@@ -18,7 +18,7 @@ We're going to start off in /ModKit/.
 
 ## Making Items ##
 
-### Open the project contained in /ModKit/EcoModKit/ in Unity 5.1.3f or higher.
+### Open the project contained in /ModKit/EcoModKit/ in Unity 5.2f or higher.
 
 You should have an empty scene with a camera and a directional light.  Everything you put in this scene will be packaged 
 into a mod package.  
