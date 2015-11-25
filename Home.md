@@ -1,1 +1,3 @@
-Welcome to the EcoModKit wiki!
+Welcome to the Eco wiki!
+
+<Insert instructions for setting up Eco here>
