@@ -11,14 +11,10 @@ I will be going through the detailed steps to recreate my ItemTorch example from
 We will, however, be going a bit farther.  We will also be able to place the torch on the ground and pick it back up! 
 
 First off, make sure you followed the instructions in the installation section.
-Inside the ECO folder, you should have a /Server/ folder and a /ModKit/ folder.  
-
-We're going to start off in /ModKit/.
-
 
 ## Making Items ##
 
-### Open the project contained in /ModKit/EcoModKit/ in Unity 5.2f or higher.
+### Open up your Unity project with the modkit unity package imported.
 
 You should have an empty scene with a camera and a directional light.  Everything you put in this scene will be packaged 
 into a mod package.  
