@@ -1,3 +1,5 @@
 Welcome to the Eco wiki!
-
-<Insert instructions for setting up Eco here>
+  
+**Check out the side bar for installation / getting started instructions.**
+  
+If you have any questions, email me at nfuller@strangeloopgames.com
