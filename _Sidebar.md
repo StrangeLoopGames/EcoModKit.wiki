@@ -5,4 +5,4 @@ Introduction
 
 ---  
 
-*See all pages for reference & usage tutorials.*
+*See all pages (above) for reference & usage tutorials.*
