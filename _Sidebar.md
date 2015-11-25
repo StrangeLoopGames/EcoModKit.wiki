@@ -1,4 +1,3 @@
----
 Introduction  
 
 * [Installation](https://github.com/StrangeLoopGames/EcoModKit/wiki/Installation)
@@ -6,4 +5,4 @@ Introduction
 
 ---  
 
-See all pages for reference & usage tutorials.
+*See all pages for reference & usage tutorials.*
