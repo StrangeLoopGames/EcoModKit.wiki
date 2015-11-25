@@ -1,8 +1,8 @@
 ---
 Introduction  
 
-*[Installation](https://github.com/StrangeLoopGames/EcoModKit/wiki/Installation)
-*[Getting Started](https://github.com/StrangeLoopGames/EcoModKit/wiki/Items-&-World-Objects)  
+* [Installation](https://github.com/StrangeLoopGames/EcoModKit/wiki/Installation)
+* [Getting Started](https://github.com/StrangeLoopGames/EcoModKit/wiki/Items-&-World-Objects)  
 
 ---  
 
