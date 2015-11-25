@@ -10,7 +10,7 @@
 I will be going through the detailed steps to recreate my ItemTorch example from the video [Here](https://www.youtube.com/watch?v=0xnTZZwf_a0)
 We will, however, be going a bit farther.  We will also be able to place the torch on the ground and pick it back up! 
 
-First off, pull a copy of the game from our public repo.
+First off, make sure you followed the instructions in the installation section.
 Inside the ECO folder, you should have a /Server/ folder and a /ModKit/ folder.  
 
 We're going to start off in /ModKit/.
