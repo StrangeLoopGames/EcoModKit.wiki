@@ -120,7 +120,7 @@ The generated code is subject to change rapidly, but as of time of writing it sh
 		using Eco.Gameplay.Players;
 		using Eco.Shared.Math;
 
-		[Serializable, DataContract]
+		[DataContract]
 		public class ItemTorch : Item, IPlacesWorldObject
 		{
 			public ItemTorch()
@@ -158,7 +158,7 @@ Much of this will change, but briefly going over the current state of the Item c
 		
 Standard includes, including the beginnings of our API, most of which will be consolidated into Eco.API in the future.
 
-		[Serializable, DataContract]
+		[DataContract]
 		public class ItemTorch : Item, IPlacesWorldObject
 
 The attributes denote that this item can be saved by our serializer, and our currently required.
@@ -213,9 +213,13 @@ That's it for now on the code side of things, we'll revisit this once we have ou
 Open *ECO/Server/Mods/Player/PlayerDefaults.cs*.
 This file contains all the defaults that a player will have.  
 Under:
+
 		public static ItemList GetDefaultInventory()
+
 Add a:
+
 		list.AddItem<ItemTorch>(1);
+
 After the others.
 
 The one means that only one of the item will be added to the player inventory on first login.
