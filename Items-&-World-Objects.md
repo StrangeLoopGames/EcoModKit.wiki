@@ -38,7 +38,7 @@ For the torch example, we call our item class: ItemTorch.
 
 Expand the children of this object and you have:
 
-![The Components of an Item](http://i.imgur.com/gS7Um5R.png)
+![The Components of an Item](http://imgur.com/JZFxVxU)
 
 Any mod is composed of multiple different parts, represented by the child objects of the main object.  This is to keep everything
 coherent and in the same place.
@@ -46,7 +46,8 @@ Explained, the hierarchy for an item mod is:
 
 * Class Name in the Code
 	* Tool - If this item is something you hold in your hand, then put the 3d model as a child of this. It will automatically show up in the player's hand when the item is equipped.
-	* Icon - This is the icon that will show in the player's inventory.
+	* Icon - This is the icon that will show in the player's inventory. The foreground and background section are images that make the final icon.
+
 
 ### Change the Icon
 
@@ -351,7 +352,6 @@ That's it! If you run the game the torch should be placeable on the ground, then
 Thanks for sticking through what is likely to be the first of many modding tutorials.
 
 If you have any questions, email me at <nfuller@strangeloopgames> or find me on the Slack if you backed for dev access.
-
 
 
 
