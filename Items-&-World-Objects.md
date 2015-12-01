@@ -38,7 +38,7 @@ For the torch example, we call our item class: ItemTorch.
 
 Expand the children of this object and you have:
 
-![The Components of an Item](http://imgur.com/JZFxVxU)
+![The Components of an Item](http://i.imgur.com/JZFxVxU.png)
 
 Any mod is composed of multiple different parts, represented by the child objects of the main object.  This is to keep everything
 coherent and in the same place.
