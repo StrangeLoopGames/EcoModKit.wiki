@@ -52,15 +52,17 @@ Explained, the hierarchy for an item mod is:
 ### Change the Icon
 
 The icon defaults to Icon_Axe, so let's change that.
-Click on the Icon object in the hierarchy to see:
+Click on the Foreground object under the Icon Object in the hierarchy to see:
 
-![Icon Component](http://i.imgur.com/70qeQop.png)
+![Icon Component](http://i.imgur.com/3N7xHE7.png)
 
 Just change the sprite to any 128x128 pixels sprite to change the icon of the item.  
 
 If you're importing your own icon sprite, be sure to set the 'Texture Type' to 'Sprite' as such:
 
 ![Proper Texture Type](http://i.imgur.com/9vz1Gbd.png)
+
+You can do the same thing for the background to change the back of the item icon.
 
 ### Add The Tool
 
@@ -352,7 +354,6 @@ That's it! If you run the game the torch should be placeable on the ground, then
 Thanks for sticking through what is likely to be the first of many modding tutorials.
 
 If you have any questions, email me at <nfuller@strangeloopgames> or find me on the Slack if you backed for dev access.
-
 
 
 
