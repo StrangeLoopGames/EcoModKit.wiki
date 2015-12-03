@@ -4,7 +4,11 @@ You can write custom chat commands by making a ChatCommandHandler on the server 
 
 It's pretty easy, just make a public class like so:
 
+    
+    using System;
     using Eco.Gameplay;
+    using Eco.Gameplay.Players;
+    using Eco.Shared.Math;
 
     public class MyCustomChatCommandHandler : IChatCommandHandler
     {
