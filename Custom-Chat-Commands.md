@@ -19,4 +19,6 @@ It's pretty easy, just make a public class like so:
         }
     }
 
-Name is something unique and then process commands as shown.  Remember to handle cases like bad user input!
+Return true when the command was handled and false otherwise.  This way we know whether or not to pass the command to the next handler down the chain.
+
+Name it something unique and then process commands as shown.  Remember to handle cases like bad user input!
