@@ -27,6 +27,6 @@ It's pretty easy, just make a public class like so:
 
 *When a player types /move 50,40,100 he will be teleported there.*
 
-Return true when the command was handled and false otherwise.  This way we know whether or not to pass the command to the next handler down the chain. You can have as many handlers as you want, so there will be no conflicts between different mods.
+Return true when the command was handled and false otherwise.  This way we know whether or not to pass the command to the next handler down the chain. You can have as many handlers as you want, so there will be no conflicts between different mods as long as they aren't using the same command string.
 
 Name it something unique and then process commands as shown.  Remember to handle cases like bad user input!
