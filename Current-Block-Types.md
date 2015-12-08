@@ -1,4 +1,4 @@
-// Copyright (c) Strange Loop Games. All rights reserved.
+```// Copyright (c) Strange Loop Games. All rights reserved.
 // See LICENSE file in the project root for full license information.
 
 namespace Eco.Shared.Voxel
@@ -296,4 +296,4 @@ namespace Eco.Shared.Voxel
         public override LegacyBlockType LegacyType { get { return LegacyBlockType.GoldOre; } }
     }
 
-}
+}```
