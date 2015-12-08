@@ -1,4 +1,4 @@
-## This will change in the future, for now, here's a reference to the types we have implemented.
+# This will change in the future, for now, here's a reference to the types we have implemented.
 
 ```
 // Copyright (c) Strange Loop Games. All rights reserved.
