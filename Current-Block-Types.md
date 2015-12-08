@@ -297,4 +297,5 @@ namespace Eco.Shared.Voxel
         public override LegacyBlockType LegacyType { get { return LegacyBlockType.GoldOre; } }
     }
 
-}```
+}
+```
