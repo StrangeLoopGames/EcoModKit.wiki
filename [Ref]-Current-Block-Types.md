@@ -145,55 +145,6 @@ namespace Eco.Shared.Voxel
         {
             this.pollutants = 10;
         }
-
-        public override void Tick(IAwakener awakener)
-        {
-            if (this.firstTick)
-            {
-                // bit hacky method to increase pollution range of piles of tailings
-                TailingsBlock leftTailings = WorldCache.GetBlock(this.worldPosition + Vector3i.left) as TailingsBlock;
-                TailingsBlock rightTailings = WorldCache.GetBlock(this.worldPosition + Vector3i.right) as TailingsBlock;
-                TailingsBlock forwardTailings = WorldCache.GetBlock(this.worldPosition + Vector3i.forward) as TailingsBlock;
-                TailingsBlock backTailings = WorldCache.GetBlock(this.worldPosition + Vector3i.back) as TailingsBlock;
-                TailingsBlock upTailings = WorldCache.GetBlock(this.worldPosition + Vector3i.up) as TailingsBlock;
-                TailingsBlock downTailings = WorldCache.GetBlock(this.worldPosition + Vector3i.down) as TailingsBlock;
-
-                if (leftTailings != null)
-                {
-                    leftTailings.pollutants += 10;
-                    awakener.Awaken(this.worldPosition + Vector3i.left);
-                }
-                if (rightTailings != null)
-                {
-                    rightTailings.pollutants += 10;
-                    awakener.Awaken(this.worldPosition + Vector3i.right);
-                }
-                if (forwardTailings != null)
-                {
-                    forwardTailings.pollutants += 10;
-                    awakener.Awaken(this.worldPosition + Vector3i.forward);
-                }
-                if (backTailings != null)
-                {
-                    backTailings.pollutants += 10;
-                    awakener.Awaken(this.worldPosition + Vector3i.back);
-                }
-                if (upTailings != null)
-                {
-                    upTailings.pollutants += 10;
-                    awakener.Awaken(this.worldPosition + Vector3i.up);
-                }
-                if (downTailings != null)
-                {
-                    downTailings.pollutants += 10;
-                    awakener.Awaken(this.worldPosition + Vector3i.down);
-                }
-
-                this.firstTick = false;
-            }
-
-            base.Tick(awakener);
-        }
     }
 
     [Solid, Diggable, PollutionSource]
