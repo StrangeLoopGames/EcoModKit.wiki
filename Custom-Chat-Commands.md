@@ -18,7 +18,7 @@ It's pretty easy, just make a public class like so:
             {
                 case "move":
                     var pos = args.Split(new[] { ',' }, 3);
-                    player.Position = new Vector3(Convert.ToInt32(pos[0]), Convert.ToInt32(pos[1]), Convert.ToInt32(pos[2]));
+                    player.SetPosition(new Vector3(Convert.ToInt32(pos[0]), Convert.ToInt32(pos[1]), Convert.ToInt32(pos[2])));
                     return true;
             }
             return false;
