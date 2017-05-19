@@ -1,4 +1,4 @@
-# Adding Avatar Part Items
+# Adding Clothing & Tool Items
 
 ### Overview
 
