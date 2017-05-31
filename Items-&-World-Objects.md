@@ -2,7 +2,6 @@
 
 *Note: The Mod Kit is in early development.  This tutorial should get you going adding new items and world objects.*
 
-*If anything goes wrong or is confusing, shoot me an email at <nfuller@strangeloopgames.com>*
 
 *We currently do not have support for organism or block modding, but it's coming!*
 
