@@ -102,7 +102,7 @@ Now, I'll quickly go over the numbered features of the exporter:
 6. Once configured, click this to export the package.
 7. Expand this drop down to see a list of the mods to be exported.
 
-Name your mod something new in field (3), then click export.  All should go well, if it doesn't, shoot me a screenshot at <nfuller@strangeloopgames.com>
+Name your mod something new in field (3), then click export. 
 
 Your mod package is now installed into your local Eco server and (almost) ready to be used.
 
@@ -356,7 +356,6 @@ That's it! If you run the game the torch should be placeable on the ground, then
 
 Thanks for sticking through what is likely to be the first of many modding tutorials.
 
-If you have any questions, email me at <nfuller@strangeloopgames> or find me on the Slack if you backed for dev access.
 
 
 
