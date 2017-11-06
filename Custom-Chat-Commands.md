@@ -6,7 +6,7 @@ For example:
 
     public class MyModCommands : IChatCommandHandler
     {
-        [ChatCommand("View your current skill title", ChatAuthorizationLevel.User)]
+        [ChatCommand("View your current skill title")]
         public static void WhoAmI(User user)
         {
             user.Player.SendTemporaryMessage(user.Player.SkillTitle);
