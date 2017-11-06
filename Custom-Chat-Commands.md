@@ -46,7 +46,8 @@ Chat command methods can take the following types as arguments:
 * float
 * string
 * bool - parsed as int.parse(string input) != 0  
-* User
+* User - parsed from the username, guaranteed to not be null.
+
 
 All of these types are guaranteed to not be null. The chat manager catches null before invoking the command.
 If the first argument is of type User, the command handler assigns that argument to the invoking user.
