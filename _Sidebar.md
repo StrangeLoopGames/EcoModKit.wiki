@@ -2,11 +2,11 @@ Introduction
 
 * [[Installation]]
 
-**Client**
+### Client
 * [Getting Started](Items-&-World-Objects)
 * [[Clothing-And-Tool-Items]]
 
-**Server**
+### Server
 * [[Custom-Chat-Commands]]
 * [[Everything-is-an-Item]]
 * [[Generic-Authorization]]
