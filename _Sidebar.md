@@ -1,9 +1,9 @@
 Introduction  
 
-* [Installation](../Installation)
+* [[Installation]]
 
 **Client**
-* [Getting Started](../Items-&-World-Objects)
+* [Getting Started](Items-&-World-Objects)
 * [[Clothing-And-Tool-Items]]
 
 **Server**
