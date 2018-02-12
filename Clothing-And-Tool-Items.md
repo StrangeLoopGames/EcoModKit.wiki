@@ -1,3 +1,5 @@
+# **Not Currently in ModKit** (will be added soon)
+
 ### Overview
 
 Avatar parts are a bit different than normal items types, since they may have meshes which must be attached to avatars in the game.
