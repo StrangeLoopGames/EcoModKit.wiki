@@ -1,7 +1,19 @@
 Introduction  
 
-* [Installation](https://github.com/StrangeLoopGames/EcoModKit/wiki/Installation)
-* [Getting Started](https://github.com/StrangeLoopGames/EcoModKit/wiki/Items-&-World-Objects)  
+* [Installation](../Installation)
+
+**Client**
+* [Getting Started](../Items-&-World-Objects)
+* [[Clothing-And-Tool-Items]]
+
+**Server**
+* [[Custom-Chat-Commands]]
+* [[Everything-is-an-Item]]
+* [[Generic-Authorization]]
+* [[Item-Callbacks]]
+* [[Modifying-the-World]]
+* [[Save-Load]]
+
 
 ---  
 
