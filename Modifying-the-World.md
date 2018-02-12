@@ -2,18 +2,18 @@
 
 ## How to change the world
 
-1. Import `Eco.Gameplay.API`
+1. Import `Eco.World`
 
-2. Call any of the following functions:
+2. Call any of the following functions from World:
 
 
         public static Block GetBlock(Vector3i position)
      
-        public static void SetBlock<T>(Vector3i position, Player player)
+        public static void SetBlock<T>(Vector3i position)
      
-        public static void SetBlock(Type blockType, Vector3i position, Player player)
+        public static void SetBlock(Type blockType, Vector3i position)
      
-        public static void DeleteBlock(Vector3i position, Player player)
+        public static void DeleteBlock(Vector3i position)
 
    
 You may set player to be null to skip authorization tests.
