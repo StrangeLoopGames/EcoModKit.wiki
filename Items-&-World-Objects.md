@@ -5,7 +5,8 @@
 ## Step 1 ##
 Follow the installation instructions to download and install the ModKit into a fresh Unity project.
 
-Once you have finished the installation, open the existing TemplateScene.unity scene.
+Once you have finished the installation, copy ModKit/TemplateScene.unity and rename it to something describing the items you plan to make. Select the new scene in the project tab and then at the bottom of the inspector tab add the scene to a bundle.
+[[/images/tutorial-set-bundle.png|Set Asset bundle]]
 
 ## Step 2 ##
 ### Adding New Items ###
