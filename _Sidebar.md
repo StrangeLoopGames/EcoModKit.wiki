@@ -5,6 +5,7 @@
 ### Client
 * [Getting Started](Items-&-World-Objects)
 * [[Clothing-And-Tool-Items]]
+* [[Animation]]
 
 ### Server
 * [[Custom-Chat-Commands]]
