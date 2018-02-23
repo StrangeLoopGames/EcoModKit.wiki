@@ -152,4 +152,32 @@ I usually copy and modify the Template scene by:
 
 [[/images/tutorial/ObjectSetupRotation3.gif|animation controller setup]]
 
+- You can test the Fan with ModKit -> Build Current Bundle then reconnect to the server. The Fan switch should work now!
+
 ### Animating Lighting (Unity Events)
+- Material Swapping
+  - The model uses an emission texture that covers the light emitting area. One efficient way to make the light toggle on/off is to create a duplicate material with the emission turned off.
+  - We will also assign the off material to the light so it doesn't flicker on -> off when placing.
+
+[[/images/tutorial/ObjectSetupLight1.gif|animation controller setup]]
+
+- Unity Event Setup
+  - We will be syncing the light by creating a new boolean state event named "Light" (matches the AnimationState set by the server script)
+  - Swap materials by dragging "Ceiling Fan Support" (which contains the light portion) into the Enabled/Disabled event slots and then selecting to override Renderer.sharedMaterial with our On/Off materials.
+
+[[/images/tutorial/ObjectSetupLight2.gif|animation controller setup]]
+
+- Light & Global Illumination Setup
+  - Create a Point Light and add the EcoLight script, this enables the point light when GI is disabled
+  - Create a Sphere, assign it to layer "OnlyGI" and remove its collider
+  - Create a new material with a high emission property and assign it to the sphere. Also make sure it uses the curved/standard shader. (not shown in this gif)
+
+[[/images/tutorial/ObjectSetupLight3.gif|animation controller setup]]
+
+- Unity Event Setup
+  - Disable the Light transform which contains our Point/GI lights so we don't get flickering if it spawns turned off
+  - Create a new entry in the Light boolean state event to sync the game object's active state with the "Light" AnimationState
+
+[[/images/tutorial/ObjectSetupLight4.gif|animation controller setup]]
+
+- You can test the Fan with ModKit -> Build Current Bundle then reconnect to the server. The fan should be fully functional!
