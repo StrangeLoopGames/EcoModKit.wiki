@@ -130,12 +130,26 @@ I usually copy and modify the Template scene by:
   
   [[/images/tutorial/interactable.png|interaction setup light]]
 
-### Animating the model
-  - There are many ways to accomplish things in unity. For the fan spin we could use a tween script, import an animation from a modeling program or make our own animation in unity. In this case we will make one in unity and use an animation controller.
+### Animating Rotation (Animation Controller)
+- There are many ways to accomplish things in unity. For the fan rotation we could use a tween script, import an animation from a modeling program or make our own animation in unity. In this case we will make one in unity and use an animation controller to demonstrate how to work with animation controllers.
+- Setting up the Animator
   - Select the CeilingLamp file in the Project tab and in the Inspector tab click "Rig" and change Animation Type to Generic then hit Apply. This will create an Avatar as a child of the model.
   - In the Project tab right click in the files area and do Create -> AnimationController
   - Select the CeilingLamp in the Hierarchy tab and add a Animator component if it doesn't already have one. Then assign the Avatar from the model and drag the new animation controller into the controller slot.  
- [[/images/tutorial/ObjectSetup3.gif|animation controller setup]]
-  - Select the CeilingLamp in the Hierarchy tab
-  - Double click on the animation controller to open the editor.
-  - right click in the grid area and Create State -> Empty then rename it to Off. This will be our off state and it doesn't really need an animation.
+
+[[/images/tutorial/ObjectSetupRotation1.gif|animation controller setup]]
+
+- Creating a Rotation Animation
+  - Create a new animation by opening the Animation window and creating a new clip while the CeilingLamp is selected.
+  - Hit record and then rotating the fan automatically adds the rotation to the clip, then we set the end of the clip to 360 so the fan completes a rotation. You can adjust animation curves for finer control of the motion.
+
+[[/images/tutorial/ObjectSetupRotation2.gif|animation controller setup]]
+
+- Animation Controller Setup
+  - Double click on the animation controller to open the editor. Notice the animation clip we just created is already included.
+  - Right click in the grid area and Create State -> Empty then rename it to Off. This will be our off state so it doesn't need an animation.
+  - Make transitions between the on/off states and add a parameter named 'Fan' (This name must match the AnimationState name defined on the server, the WorldObject script will automatically keep it in sync with the server variable)
+
+[[/images/tutorial/ObjectSetupRotation3.gif|animation controller setup]]
+
+### Animating Lighting (Unity Events)
