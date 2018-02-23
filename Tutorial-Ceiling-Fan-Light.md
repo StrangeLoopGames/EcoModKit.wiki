@@ -50,7 +50,7 @@ I usually copy and modify the Template scene by:
     - /give WindTurbine (if you don't have a power source & place nearby)
   - Place the Ceiling Fan, it should appear but not do anything yet
 
-### Making it work
+### Customizing Server Code
   - To make things interesting, lets have 2 switches for the fan.
   - Delete the line `[RequireComponent(typeof(OnOffComponent))]` one switch is boring!
   - Here is the modified CeilingFanObject code with comments included where something changed
@@ -115,3 +115,19 @@ I usually copy and modify the Template scene by:
     }
 ```
   - For bonus points you might want to vary the Housing value based on Fan/Light states
+  - You need to restart the server so these code changes take effect, might as well do that now
+
+### Sending Custom Interactions
+  - Back in Unity I added 2 chains for switches and changed their colliders to be triggers so you can walk through them. (just using cylinders/spheres for this example) 
+
+  [[/images/tutorial/switches.png|programmer art switches]]
+  - On the chains add a SpecificInteractable component using the same strings from the server code. Now interacting with these colliders will send those strings to the server to toggle light/fan state. Also add a CustomControlName component to display which interactions work and what each switch does. Set one to "Light" and the other "Fan" 
+  
+  [[/images/tutorial/interactable.png|interaction setup light]]
+
+### Animating the model
+  - There are many ways to accomplish things in unity. For the fan spin we could use a tween script, import an animation from a modeling program or make our own animation in unity. In this case we will make one in unity and use an animation controller.
+  - Select the CeilingLamp file in the Project tab and in the Inspector tab click "Rig" and change Animation Type to Generic then hit Apply. This will create an Avatar as a child of the model.
+  - In the Project tab right click in the files area and do Create -> AnimationController
+  - Select the CeilingLamp in the Hierarchy tab and add a Animator component if it doesn't already have one. Then assign the Avatar from the model and drag the new animation controller into the controller slot.  
+ [[/images/tutorial/ObjectSetup3.gif|animation controller setup]]
