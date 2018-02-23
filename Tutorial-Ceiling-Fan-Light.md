@@ -57,7 +57,8 @@ I usually copy and modify the Template scene by:
 ``` c#
     public partial class CeilingFanObject : WorldObject
     {
-        // Added FanOn and LightOn so we have 2 switches which will get saved thanks to the Serialized attribute
+        // Added FanOn and LightOn so we have 2 switches 
+        // which will get saved thanks to the Serialized attribute
         [Serialized] public bool FanOn = true;
         [Serialized] public bool LightOn = true;
         public override string FriendlyName { get { return "Celing Fan"; } } 
@@ -65,12 +66,13 @@ I usually copy and modify the Template scene by:
         protected override void Initialize()
         {
             this.GetComponent<MinimapComponent>().Initialize("Lights");
+            // Added custom power consumption
             this.InitPowerConsumption();
             this.GetComponent<PowerGridComponent>().Initialize(10, new ElectricPower());        
             this.GetComponent<HousingComponent>().Set(CeilingFanItem.HousingVal);                                
         }
 
-        // Added this function that changes the power consumed based on if the light & fan are enabled
+        // Added this to change power consumed based on if the light & fan are enabled
         public void InitPowerConsumption()
         {
             float power = 0f;
@@ -82,8 +84,8 @@ I usually copy and modify the Template scene by:
             this.GetComponent<PowerConsumptionComponent>().Initialize(power); 
         }
 
-        // We will be sending the server "Fan" and "Light" when their switches are right clicked
-        // Also update the power consumed when switches are toggled
+        // We will be sending the server "Fan" and "Light" when their switches
+        // are right clicked, also update the power consumed when switches are toggled
         public override InteractResult OnActRight(InteractionContext context)
         {
             if (context.Parameters != null && context.Parameters.ContainsKey("Fan"))
@@ -103,7 +105,7 @@ I usually copy and modify the Template scene by:
         }
 
         // Finally we send the Fan & Light states to clients using Animated States
-        // Operating indicates that room/power requirements are fulfilled 
+        // Operating indicates that room/power requirements are fulfilled
         public override void Tick()
         {
             base.Tick();
@@ -112,3 +114,4 @@ I usually copy and modify the Template scene by:
         }
     }
 ```
+  - For bonus points you might want to vary the Housing value based on Fan/Light states
