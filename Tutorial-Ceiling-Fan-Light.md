@@ -176,7 +176,7 @@ I usually copy and modify the Template scene by:
 
 - Unity Event Setup
   - Disable the Light transform which contains our Point/GI lights so we don't get flickering if it spawns turned off
-  - Create a new entry in the Light boolean state event to sync the game object's active state with the "Light" AnimationState
+  - Create a new entry in the Light boolean state event Changed event and set it to call GameObject.SetActive(bool) on our lights.
 
 [[/images/tutorial/ObjectSetupLight4.gif|animation controller setup]]
 
