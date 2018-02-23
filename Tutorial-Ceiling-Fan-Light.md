@@ -40,9 +40,6 @@ I usually copy and modify the Template scene by:
     - Browse to your server folder then create a new folder under Mods, I used Mods/Tutorial and saved as tutorial.unity3d
 
 ### Initial Server Setup
-  - You can use any text editor to edit the server scripts but it's nice to have
-    - Syntax highlighting - [https://www.visualstudio.com/downloads/](Visual Studio Community)
-    - Code Completion - for this mod I tried using [Pradoxzon's DumpDlls](https://pradoxzon.squarespace.com/eco-mods/dumpdlls/) which worked very nicely.
   - The CeilingFan seems pretty similar to an ElectricWallLamp so I copied Mods/AutoGen/WorldObject/ElectricWallLamp.cs to Mods/Tutorial/CeilingFan.cs
   - Then did a search/replace of "ElectricWallLamp" with "CeilingFan" and "Electric Wall Lamp" with "Ceiling Fan"
   - Start the server and connect to it
@@ -52,6 +49,11 @@ I usually copy and modify the Template scene by:
     - /give CeilingFan
     - /give WindTurbine (if you don't have a power source & place nearby)
   - Place the Ceiling Fan, it should appear but not do anything yet
+
+### Server Code Environment Setup (optional)
+  - You can use any text editor to edit the server scripts but if you plan on getting into it I'd highly recommend getting
+    - Syntax highlighting - [Visual Studio Community](https://www.visualstudio.com/downloads/)
+    - Code Completion - for this mod I tried using [Pradoxzon's DumpDlls](https://pradoxzon.squarespace.com/eco-mods/dumpdlls/) which worked very nicely.
 
 ### Customizing Server Code
   - To make things interesting, lets have 2 switches for the fan.
