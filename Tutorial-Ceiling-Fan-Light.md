@@ -131,3 +131,6 @@ I usually copy and modify the Template scene by:
   - In the Project tab right click in the files area and do Create -> AnimationController
   - Select the CeilingLamp in the Hierarchy tab and add a Animator component if it doesn't already have one. Then assign the Avatar from the model and drag the new animation controller into the controller slot.  
  [[/images/tutorial/ObjectSetup3.gif|animation controller setup]]
+  - Select the CeilingLamp in the Hierarchy tab
+  - Double click on the animation controller to open the editor.
+  - right click in the grid area and Create State -> Empty then rename it to Off. This will be our off state and it doesn't really need an animation.
