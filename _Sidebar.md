@@ -4,6 +4,7 @@
 
 ### Client
 * [Getting Started](Items-&-World-Objects)
+* [[Tutorial-Ceiling-Fan-Light]]
 * [[Clothing-And-Tool-Items]]
 * [[Animation]]
 
