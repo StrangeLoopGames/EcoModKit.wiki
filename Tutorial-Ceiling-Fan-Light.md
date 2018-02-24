@@ -4,6 +4,7 @@ This tutorial will cover:
   - Custom interactions and interaction tooltips
   - Using WorldObject.AnimationState to trigger both UnityEvents and Animator events
 
+[Completed Tutorial Download](https://github.com/StrangeLoopGames/EcoModKit/raw/master/Tutorial.unitypackage "Tutorial")
 
 (Thank to Phlo for donating the model for this tutorial!)
 [[/images/tutorial/CeilingFan.gif|Animated Ceiling Fan]]
