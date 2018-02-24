@@ -38,6 +38,7 @@ I usually copy and modify the Template scene by:
   - Do a Menu File -> Save Project to ensure misc things like material changes get saved.
   - Then Menu ModKit -> Build Current Bundle
     - Browse to your server folder then create a new folder under Mods, I used Mods/Tutorial and saved as tutorial.unity3d
+    - The top level transforms will automatically get deactivated every time you build bundles. (This is required for our mod system and it's easy to forget to do this so it's now automated)
 
 ### Initial Server Setup
   - The CeilingFan seems pretty similar to an ElectricWallLamp so I copied Mods/AutoGen/WorldObject/ElectricWallLamp.cs to Mods/Tutorial/CeilingFan.cs
