@@ -1,9 +1,9 @@
-This tutorial will cover setting up this multi-function Ceiling Fan / Light. 
-  - Setting up icons
+This tutorial will cover:
   - Setting up lights that play well with both Global Illumination
-  - Setting up server item/object based on an existing server item
-  - Using WorldObject.AnimationState to trigger custom animations
-  - Setting up custom interactions and interaction tooltips
+  - Creating a server item/object based on an existing server item
+  - Custom interactions and interaction tooltips
+  - Using WorldObject.AnimationState to trigger both UnityEvents and Animator events
+
 
 (Thank to Phlo for donating the model for this tutorial!)
 [[/images/tutorial/CeilingFan.gif|Animated Ceiling Fan]]
