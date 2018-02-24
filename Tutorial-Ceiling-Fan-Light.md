@@ -1,4 +1,4 @@
-This tutorial will cover:
+This is an introduction tutorial to help teach through practice, it covers:
   - Setting up lights that play well with both Global Illumination
   - Creating a server item/object based on an existing server item
   - Custom interactions and interaction tooltips
@@ -55,11 +55,11 @@ I usually copy and modify the Template scene by:
 ### Server Code Environment Setup (optional)
   - You can use any text editor to edit the server scripts but if you plan on getting into it I'd highly recommend getting
     - Syntax highlighting - [Visual Studio Community](https://www.visualstudio.com/downloads/)
-    - Code Completion - for this mod I tried using [Pradoxzon's DumpDlls](https://pradoxzon.squarespace.com/eco-mods/dumpdlls/) which worked very nicely.
+    - Code Completion - For this tutorial I tried using [Pradoxzon's DumpDlls](https://pradoxzon.squarespace.com/eco-mods/dumpdlls/) which worked very nicely.
 
 ### Customizing Server Code
   - To make things interesting, lets have 2 switches for the fan.
-  - Delete the line `[RequireComponent(typeof(OnOffComponent))]` one switch is boring!
+  - Delete the line `[RequireComponent(typeof(OnOffComponent))]` (one switch is boring!)
   - Here is the modified CeilingFanObject code with comments included where something changed
 ``` c#
     public partial class CeilingFanObject : WorldObject
