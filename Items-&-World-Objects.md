@@ -5,8 +5,7 @@
 ## Step 1 ##
 Follow the installation instructions to download and install the ModKit into a fresh Unity project.
 
-Once you have finished the installation, copy ModKit/TemplateScene.unity and rename it. (here I moved it to Assets/Tutorial/Tutorial.unity) **Select the new scene in the project tab and then at the bottom of the inspector tab add the scene to a bundle.**
-[[/images/tutorial-set-bundle.png|Set Asset bundle]]
+Once you have finished the installation, copy ModKit/TemplateScene.unity to a folder outside of ModKit and rename it. (Don't change/save files inside the ModKit directory)
 
 ## Step 2 ##
 ### Adding New Items ###
@@ -25,19 +24,16 @@ Similar to items, there is a sample world object in the template scene that can 
 **Objects must be named ending in "Object"; this is how the mod kit finds modded objects.**
 
 ## Step 3 ##
-Mods for Eco are exported as asset bundles from within unity.  The first step is assigning your scene to an asset bundle; you can use whatever name you wish, just ensure that ONLY the scene is tagged into an asset bundle and nothing else.
+Mods for Eco are exported as asset bundles from within unity. Select ModKit->Build Current Bundle to export your objects into an asset bundle. This will open a save file dialogue so you can export directly into your mod's server folder.
 
-Once tagged, select ModKit->Build Bundles to export your objects into an asset bundle.  Ensure that all objects in the scene are deactivated before exporting!
+In general, you should make a new folder to hold all files needed for your mod, place both the unity3d file and any code files needed here.
 
 ## Step 4 ##
-Install you mod into the Eco server.  First, copy the exported asset bundle file, it will be located in the Assets/StreamingAssets folder of your unity project after you build the bundle.
-
-Copy the MYMODNAME.unity3d file over to the Mods folder of the server.  In general, you should make a new folder to hold all files needed for your mod, place both the unity3d file and any code files needed here.
-
-## Step 5 ##
 Run the server.  Mods are downloaded automatically when connecting to a server, so once the server has started running, simply connect to it and you will download the mod automatically.
 
-## Step 6 ##
+EcoServer 0.7.2 adds options to continuously scan for mod changes in the ModKit tab or manually scan for changes under the ModKit menu so you don't need to restart the server for unity changes.
+
+## Step 5 ##
 Test out your new items by using admin commands to give yourself the items.  If all has gone well, you should be well on your way to making more modifications.
 
 Join the modding channel of the official Eco Discord if you have any further questions!
