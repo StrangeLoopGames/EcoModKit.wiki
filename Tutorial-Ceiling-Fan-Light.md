@@ -4,12 +4,10 @@ This is an introduction tutorial to help teach through practice, it covers:
   - Custom interactions and interaction tooltips
   - Using WorldObject.AnimationState to trigger both UnityEvents and Animator events
 
-[Completed Tutorial Download](https://github.com/StrangeLoopGames/EcoModKit/raw/master/Tutorial.unitypackage "Tutorial")
-
 (Thank to Phlo for donating the model for this tutorial!)
 [[/images/tutorial/CeilingFan.gif|Animated Ceiling Fan]]
 
-Start a new Unity project and install Eco ModKit [[Installation]]
+Install Unity & Eco ModKit [[Installation]] then start a new Unity project and add the [Tutorial Start Files](https://github.com/StrangeLoopGames/EcoModKit/raw/master/TutorialStart.unitypackage "Tutorial Starter Files")
 
 I usually copy and modify the Template scene by:
   - opening Assets/EcoModKit/TemplateScene
@@ -183,3 +181,5 @@ I usually copy and modify the Template scene by:
 [[/images/tutorial/ObjectSetupLight4.gif|animation controller setup]]
 
 - You can test the Fan with ModKit -> Build Current Bundle then reconnect to the server. The fan should be fully functional!
+
+[Completed Tutorial Download](https://github.com/StrangeLoopGames/EcoModKit/raw/master/Tutorial.unitypackage "Tutorial")
