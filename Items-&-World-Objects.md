@@ -5,7 +5,7 @@
 ## Step 1 ##
 Follow the installation instructions to download and install the ModKit into a fresh Unity project.
 
-Once you have finished the installation, copy ModKit/TemplateScene.unity to a folder outside of ModKit and rename it. (Don't change/save files inside the ModKit directory)
+Once you have finished the installation, copy the asset EcoModKit/TemplateScene.unity to a folder outside of EcoModKit and rename it. (Don't change/save files inside the EcoModKit directory)
 
 ## Step 2 ##
 ### Adding New Items ###
