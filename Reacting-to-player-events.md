@@ -35,4 +35,20 @@ namespace MyModName
 
 The `IModKitPlugin` is a marker interface that allows Eco to pick this class up as a mod. `IInitializablePlugin` will require you to implement `GetStatus` and `Initialize`. Looking at examples it seems that `GetStatus` returning an empty string indicates it is ok. In the `Initialize` mod I am using `ChatManager.ServerMessageToAllLoc`. This is an invaluable method that will allow you to send yourself debugging notifications.
 
-Now go to your Eco root folder and navigate to `Eco_Data\Server\Mods`. To keep things tidy create a folder here named `MyModName`. Build your project as a library DLL and place it here. By using a DLL you will speed things up a bit because Eco will not have to compile your file. Additionally, you can make use of the latest c# features like string interpolation, which are not supported by Eco's c# compiler at present.
+Now go to your Eco root folder and navigate to `Eco_Data\Server\Mods`. To keep things tidy create a folder here named `MyModName`. Build your project as a library DLL and place it here. By using a DLL you will speed things up a bit because Eco will not have to compile your file. Additionally, you can make use of the latest c# features like string interpolation, which are not supported by Eco's c# compiler at present. Now start a local game. Every time you update your DLL you need to disconnect from the local game and reconnect to relead your mod.
+
+# Listening to craft events
+
+Ok, so now the event handling part. Let's create a method to handle crafting events:
+```csharp
+private void HandleCraftAction(CraftAction ca)
+        {
+            ChatManager.ServerMessageToAllLoc($"{ca.Username} just crafted a {ca.ItemTypeName} at {ca.X}, {ca.Y}, {ca.Z}", true);
+        }
+```
+
+Now, _something_ will need to call this method, right? Add the following to the bottom of your `Initialize` method:
+```csharp
+PlayerActions.Craft.OnActionPerformed.Add(HandleCraftAction);
+```
+There you go! All set up now.
