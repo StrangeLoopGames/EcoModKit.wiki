@@ -15,6 +15,7 @@
 * [[Item-Callbacks]]
 * [[Modifying-the-World]]
 * [[Save-Load]]
+* [[Reacting-To-Player-Actions]]
 
 
 ---  
