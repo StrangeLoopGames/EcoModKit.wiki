@@ -42,9 +42,9 @@ Now go to your Eco root folder and navigate to `Eco_Data\Server\Mods`. To keep t
 Ok, so now the event handling part. Let's create a method to handle crafting events:
 ```csharp
 private void HandleCraftAction(CraftAction ca)
-        {
-            ChatManager.ServerMessageToAllLoc($"{ca.Username} just crafted a {ca.ItemTypeName} at {ca.X}, {ca.Y}, {ca.Z}", true);
-        }
+{
+    ChatManager.ServerMessageToAllLoc($"{ca.Username} just crafted a {ca.ItemTypeName} at {ca.X}, {ca.Y}, {ca.Z}", true);
+}
 ```
 
 Now, _something_ will need to call this method, right? Add the following to the bottom of your `Initialize` method:
