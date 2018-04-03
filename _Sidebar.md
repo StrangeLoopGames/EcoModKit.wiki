@@ -15,8 +15,8 @@
 * [[Item-Callbacks]]
 * [[Modifying-the-World]]
 * [[Save-Load]]
-* [[Reacting-To-Player-Events]](Reacting to player events)
-* [[Debugging-store-interactions]](Debugging store interactions)
+* [[Reacting to player events]](Reacting-To-Player-Events)
+* [[Debugging store interactions]](Debugging-store-interactions)
 
 
 ---  
