@@ -16,7 +16,7 @@
 * [[Modifying-the-World]]
 * [[Save-Load]]
 * [[Reacting-To-Player-Events]](Reacting to player events)
-* [[
+* [[Debugging-store-interactions]](Debugging store interactions)
 
 
 ---  
