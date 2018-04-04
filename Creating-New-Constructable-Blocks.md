@@ -14,6 +14,7 @@ This tutorial assumes you have either done the tutorial for the ceiling-fan on t
 Also, this is just a basic guide to having something in game work as blocks. If you want to have models that rotate or change mesh based on neighbouring blocks, that is beyond the scope of this tutorial.
 
 **Before we Begin**
+
 Compatible Versions (for this tutorial):
 This tutorial has been tested with the below Versions. If you are using a newer or outdated version this tutorial may not work. We will try to update tutorial with the latest versions.
 
