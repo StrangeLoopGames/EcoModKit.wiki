@@ -39,11 +39,16 @@ This tutorial has been tested with the below Versions. If you are using a newer 
 * Block Set Container
 * BlockSet
 * Custom Builder
+
 ![](https://drive.google.com/uc?id=1CBHQM4K9_nQ1OIfVRCeLxEvPb5C8nYwc)
 									
 1. Right-click in the Hierarchy > select CreateEmpty from the dropdown list. Don't stress over the name, but "Blocks" or “MyBlocks” is ok.
 
+![](https://drive.google.com/uc?id=1sXYjlJWWwkSoC6VdV0hhXaQ3ZrTcM6Yg)
+
 2. Drag in the script for “Block Set Container” found in the EcoModKit > VoxelEnigne to the created object. Alternatively you can add it via the ‘Add Component’ button and searching for Block Set Container.
+
+![](https://drive.google.com/uc?id=1DEb-oJ9WSUq1yVCWPk2i7xgZwzNaFliG)
 
 3. Change the size of the Block Sets to 1.
 _A Block Set will group together all the models that are needed to display our new block._
