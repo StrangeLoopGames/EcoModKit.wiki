@@ -87,13 +87,9 @@ Leave the other settings alone. These have uses but not for creating your first 
 Finally, make sure the shader of the material seen at the bottom is Curved/Standard. 
 
 11.  Next, select your ‘CustomBuilder’ in the project window and view the “Inspector” window.
-
 Change Usage Cases: Size to 1.
-
 Changing the size will create a new dropdown group called Element 0. This will have a number of properties underneath it.
-
 Place the model you are using for your block into the Mesh field. Here it really does want a model despite it being labelled Mesh. In this case I am using the model from the SampleObject, which is just a basic cube.
-
 Finally, drag the same material used in the block definition into Preview Material field.
 
 _Note: Adding an increased size under ‘Usage Cases’ would allow us to add more models and put conditions based on if there are adjacent blocks placed next to it in game. As the purpose of this tutorial is to get a block in game, I have not added that here but in a future update I will (hopefully?) add instructions for doing this.
@@ -114,61 +110,59 @@ If you want to have multiple forms for your block you will need to repeat steps 
 The simplest to add, as they already have icons in game as shown, are “Floor, Wall, Cube, Roof, Column, Window, Stairs”  Additionally the game also has icons (not shown) for “Fence and Aqueduct”.
 
 
-
 ### Part 2 - C#
 To begin with create a .cs file just like you did in the ceiling fan tutorial. Create a new text file and rename it to an appropriate name. E.g. BeautifulBlocks.cs. Open the file in an editor (Notepad++ for example).
 
 Below is an example which places all the required definitions for the BeautifulFloor and BeautifulCube blocks to be placed in the world. I have included recipe and item definitions for completeness. The recipe will require a correct implementation. There is a copyable template below the image as well as some additional notes after the template.
 
-`namespace Eco.Mods.TechTree
-{
-    using Eco.Gameplay.Components;
-    using Eco.Gameplay.DynamicValues;
-    using Eco.Gameplay.Items;
-    using Eco.Gameplay.Skills;
-    using Eco.Gameplay.Systems.TextLinks;
-    using Eco.Shared.Serialization;
-    using Eco.World;
-    using Eco.World.Blocks;
+`    namespace Eco.Mods.TechTree`
+    `{`
+        `using Eco.Gameplay.Components;`
+        `using Eco.Gameplay.DynamicValues;`
+        `using Eco.Gameplay.Items;`
+        `using Eco.Gameplay.Skills;`
+        `using Eco.Gameplay.Systems.TextLinks;`
+        `using Eco.Shared.Serialization;`
+        `using Eco.World;`
+        `using Eco.World.Blocks;`
 
-	//replace this recipe with your own.
-        public partial class BeautifulBlockRecipe : Recipe
-    {
-        public BeautifulBlockRecipe()
-        {
- this.Products = new CraftingElement[]
-            {
-                new CraftingElement<BeautifulBlockItem>() 
-            };
-            this.Ingredients = new CraftingElement[]
-            {
-                new CraftingElement<LogItem>(5),
-                new CraftingElement<StoneItem>(5), 
-            };
-            this.CraftMinutes = new ConstantValue(5);
-            this.Initialize("Beautiful Block", typeof(BeautifulBlockRecipe));
-            CraftingComponent.AddRecipe(typeof(WorkbenchObject), this);
-        }
-    }
+	`//replace this recipe with your own.`
+        `public partial class BeautifulBlockRecipe : Recipe`
+        `{    `
+            `public BeautifulBlockRecipe()`
+            `{`
+                `this.Products = new CraftingElement[]`
+                `{`
+                     `new CraftingElement<BeautifulBlockItem>()`
+                `};`
+                `this.Ingredients = new CraftingElement[]`
+                `{`
+                    `new CraftingElement<LogItem>(5),`
+                    `new CraftingElement<StoneItem>(5),`
+                `};`
+                `this.CraftMinutes = new ConstantValue(5);`
+                `this.Initialize("Beautiful Block", typeof(BeautifulBlockRecipe));`
+                `CraftingComponent.AddRecipe(typeof(WorkbenchObject), this);`
+            `}`
+        `}    `
+        `[Serialized]`
+        `[Solid, Constructed, Wall]`
+        `public partial class BeautifulBlock : Block { }`
 
-    [Serialized]
-    [Solid, Constructed, Wall]
-    public partial class BeautifulBlock : Block { }
-
-    [Serialized]
-    [MaxStackSize(20)] // you can change this number to increase the stacksize
-    [Weight(10000)]
-    public partial class BeautifulBlockItem : BlockItem<BeautifulBlock>
-    {
-        public override string FriendlyName { get { return "Beautiful Blocks"; } }
-        public override string Description { get { return "Simply Beautiful"; } }
-    }
-	//add the below definition with name for each Form of the block you created.
-    [Serialized]
-    [Solid, Constructed, Wall]
-    [IsForm("Floor", typeof(BeautifulBlockItem))]
-    public partial class BeautifulFloorBlock : Block { }
-}`
+        `[Serialized]`
+        `[MaxStackSize(20)] // you can change this number to increase the stacksize`
+        `[Weight(10000)]`
+        `public partial class BeautifulBlockItem : BlockItem<BeautifulBlock>`
+        `{`
+            `public override string FriendlyName { get { return "Beautiful Blocks"; } }`
+            `public override string Description { get { return "Simply Beautiful"; } }`
+        `}`
+        `//add the below definition with name for each Form of the block you created.`
+        `[Serialized]`
+        `[Solid, Constructed, Wall]`
+        `[IsForm("Floor", typeof(BeautifulBlockItem))]`
+        `public partial class BeautifulFloorBlock : Block { }`
+        `}`
 
 **Notes about the c#**
 
