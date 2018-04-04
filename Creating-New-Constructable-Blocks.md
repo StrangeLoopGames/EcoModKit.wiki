@@ -11,3 +11,5 @@ I am linking to a GoogleDoc for the tutorial for now because I am still collecti
 [Creating New Constructable Blocks](https://docs.google.com/document/d/1zQFcIxWZcPSZgc3PzbsXHj373Z_ndUW_Q7HfI3iFV5E/edit?usp=sharing)
 
 Please feel free to let me know if something is unclear or could be written better.
+
+Thanks to Zeel Nightwolf & Psycho Romeo for assisting.
