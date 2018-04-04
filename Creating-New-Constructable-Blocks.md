@@ -39,6 +39,7 @@ This tutorial has been tested with the below Versions. If you are using a newer 
 * Block Set Container
 * BlockSet
 * Custom Builder
+![](https://drive.google.com/drive/folders/1kL1G6X27zV40Q9MX1N-lr9UmzYkvgfPv)
 									
 1. Right-click in the Hierarchy > select CreateEmpty from the dropdown list. Don't stress over the name, but "Blocks" or “MyBlocks” is ok.
 
