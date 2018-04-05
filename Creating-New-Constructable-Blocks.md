@@ -160,61 +160,64 @@ Below is an example which places all the required definitions for the BeautifulF
 
 ![](https://drive.google.com/uc?id=1yVzhGS6f3p5paiRgqC_8tu8VkbGommC8)
 
-`    namespace Eco.Mods.TechTree`
-    `{`
-        `using Eco.Gameplay.Components;`
-        `using Eco.Gameplay.DynamicValues;`
-        `using Eco.Gameplay.Items;`
-        `using Eco.Gameplay.Skills;`
-        `using Eco.Gameplay.Systems.TextLinks;`
-        `using Eco.Shared.Serialization;`
-        `using Eco.World;`
-        `using Eco.World.Blocks;`
 
-	`//replace this recipe with your own.`
-        `public partial class BeautifulBlockRecipe : Recipe`
-        `{    `
-            `public BeautifulBlockRecipe()`
-            `{`
-                `this.Products = new CraftingElement[]`
-                `{`
-                     `new CraftingElement<BeautifulBlockItem>()`
-                `};`
-                `this.Ingredients = new CraftingElement[]`
-                `{`
-                    `new CraftingElement<LogItem>(5),`
-                    `new CraftingElement<StoneItem>(5),`
-                `};`
-                `this.CraftMinutes = new ConstantValue(5);`
-                `this.Initialize("Beautiful Block", typeof(BeautifulBlockRecipe));`
-                `CraftingComponent.AddRecipe(typeof(WorkbenchObject), this);`
-            `}`
-        `}    `
-        `[Serialized]`
-        `[Solid, Constructed, Wall]`
-        `public partial class BeautifulBlock : Block { }`
+namespace Eco.Mods.TechTree
+{
+    using Eco.Gameplay.Components;
+    using Eco.Gameplay.DynamicValues;
+    using Eco.Gameplay.Items;
+    using Eco.Gameplay.Skills;
+    using Eco.Gameplay.Systems.TextLinks;
+    using Eco.Shared.Serialization;
+    using Eco.World;
+    using Eco.World.Blocks;
 
-        `[Serialized]`
-        `[MaxStackSize(20)] // you can change this number to increase the stacksize`
-        `[Weight(10000)]`
-        `public partial class BeautifulBlockItem : BlockItem<BeautifulBlock>`
-        `{`
-            `public override string FriendlyName { get { return "Beautiful Blocks"; } }`
-            `public override string Description { get { return "Simply Beautiful"; } }`
-        `}`
-        `//add the below definition with name for each Form of the block you created.`
-        `[Serialized]`
-        `[Solid, Constructed, Wall]`
-        `[IsForm("Floor", typeof(BeautifulBlockItem))]`
-        `public partial class BeautifulFloorBlock : Block { }`
-        `}`
+	//replace this recipe with your own.
+        public partial class BeautifulBlockRecipe : Recipe
+    {
+        public BeautifulBlockRecipe()
+        {
+ this.Products = new CraftingElement[]
+            {
+                new CraftingElement<BeautifulBlockItem>() 
+            };
+            this.Ingredients = new CraftingElement[]
+            {
+                new CraftingElement<LogItem>(5),
+                new CraftingElement<StoneItem>(5), 
+            };
+            this.CraftMinutes = new ConstantValue(5);
+            this.Initialize("Beautiful Block", typeof(BeautifulBlockRecipe));
+            CraftingComponent.AddRecipe(typeof(WorkbenchObject), this);
+        }
+    }
 
-**Notes about the c#**
+    [Serialized]
+    [Solid, Constructed, Wall]
+    public partial class BeautifulBlock : Block { }
+
+    [Serialized]
+    [MaxStackSize(20)] // you can change this number to increase the stacksize
+    [Weight(10000)]
+    public partial class BeautifulBlockItem : BlockItem<BeautifulBlock>
+    {
+        public override string FriendlyName { get { return "Beautiful Blocks"; } }
+        public override string Description { get { return "Simply Beautiful"; } }
+    }
+	//add the below definition with name for each Form of the block you created.
+    [Serialized]
+    [Solid, Constructed, Wall]
+    [IsForm("Floor", typeof(BeautifulBlockItem))]
+    public partial class BeautifulFloorBlock : Block { }
+}
+
 
 On the class definition of the Master Block type
- `      [Serialized]
-    	[Solid, Constructed, Wall]
-    	public partial class BeautifulBlock : Block { }`
+
+`[Serialized]`
+    	`[Solid, Constructed, Wall]`
+    	`public partial class BeautifulBlock : Block { }`
+
 This is to mainly to have something to link the Item Class to.
 
 On the class definition for each form of the block...
