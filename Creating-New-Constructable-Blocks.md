@@ -122,8 +122,10 @@ Place the model you are using for your block into the Mesh field. Here it really
 In this case I am using the model from the SampleObject, which is just a basic cube.
 Finally, drag the same material used in the block definition into Preview Material field.
 
-_Note: Adding an increased size under ‘Usage Cases’ would allow us to add more models and put conditions based on if there are adjacent blocks placed next to it in game. As the purpose of this tutorial is to get a block in game, I have not added that here but in a future update I will (hopefully?) add instructions for doing this.
-This would be necessary to have ‘reactive’ blocks that change direction like the Wall, or even to have blocks that change their “appearance” like some floors do._
+```
+Note: Adding an increased size under ‘Usage Cases’ would allow us to add more models and put conditions based on if there are adjacent blocks placed next to it in game. As the purpose of this tutorial is to get a block in game, I have not added that here but in a future update I will (hopefully?) add instructions for doing this.
+This would be necessary to have ‘reactive’ blocks that change direction like the Wall, or even to have blocks that change their “appearance” like some floors do.
+```
 
 ![](https://drive.google.com/uc?id=13hrr62MGUuJuet182QDZE2m-S6qhqKK1)
 
