@@ -144,7 +144,7 @@ _**Remember: the colour you set your background to will be the colour of the tex
 14. So far we have added just one “form” for our new constructable block type.
 
 
-_**Note: Forms are the available options given to the player when holding shift and scrolling with a hammer equipped and our “Block Type” in the carried slo**_t.
+_**Note: Forms are the available options given to the player when holding shift and scrolling with a hammer equipped and our “Block Type” in the carried slot.**_
 
 ![](https://drive.google.com/uc?id=1aQcKUZmzkfeKpIkgW2AkcwbjYLfy1z_N)
 
@@ -226,11 +226,14 @@ You can add it in the same space as the others to appear as
 
 
 _**Block Attributes**_
-_**Solid**: Has Collision._
-_**Wall**: Will be used to create Rooms._
-_**Constructed**: The hammer can pick this up._
-_**Watertight**: Allows the flow of water if surrounded by this block on the bottom and 2 sides._
 
+_**Solid**: Has Collision._
+
+_**Wall**: Will be used to create Rooms._
+
+_**Constructed**: The hammer can pick this up._
+
+_**Watertight**: Allows the flow of water if surrounded by this block on the bottom and 2 sides._
 
 The line `[IsForm("Floor", typeof(BeautifulBlockItem))]` is required to define the form of the block. Make sure you put the appropriate form in the quotes. “Floor, Wall, Cube, Roof, Column, Window, Stairs, Fence or Aqueduct”. See Step 14 in the Unity section for a description of Forms.
 
