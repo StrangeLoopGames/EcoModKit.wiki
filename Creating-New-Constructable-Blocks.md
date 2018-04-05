@@ -251,7 +251,7 @@ Once inside the game you can type in the chat box
 
 Your block should appear in the carried section with it’s icon.
 
-![](https://drive.google.com/uc?id=1aQcKUZmzkfeKpIkgW2AkcwbjYLfy1z_N)
+![](https://drive.google.com/uc?id=1AYQF7T-oJsFwVpMEQLf6SA4m8eBM6xwV)
 
 Equip the hammer. Hit Tab and left click on the picture of the default block form that is showing with the word “Shift” overlayed. Check each of the forms you created in your c# file is present.
 
