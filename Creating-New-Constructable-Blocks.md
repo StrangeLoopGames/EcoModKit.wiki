@@ -90,7 +90,8 @@ For example, in the c# we might define our floor block as
     { }`
 
 In that case in Unity we will name our new block `BeautifulFloor`
-_Note we don’t include the “Block” part of the class name when naming our object in Unity._
+
+>_Note we don’t include the “Block” part of the class name when naming our object in Unity._
 
 ![](https://drive.google.com/uc?id=1UCXFaGoI0QoiIdDoFq0p_cRQrXeq1TyA)
 
