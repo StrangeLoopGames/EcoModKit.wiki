@@ -55,7 +55,7 @@ This tutorial has been tested with the below Versions. If you are using a newer 
 
 ![](https://drive.google.com/uc?id=15rzspMGjXGXfg9e_4jODaZSGe6uABlPR)
 
-_**A Block Set will group together all the models that are needed to display our new block.**_
+_A Block Set will group together all the models that are needed to display our new block._
 
 4. Create a folder for keeping things organised into your project window. Here I created a folder called `Blocks` under my Mods folder (EcoModMine). This is all just for organisation, it is your preference here what to name your folders.
 
@@ -74,6 +74,7 @@ _**A Block Set will group together all the models that are needed to display our
 8.  Rename the CustomBuilder.asset’s name so you can identify it as a specific type of block. The naming of this is also your preference. I have labelled my CustomBuilder “Beautiful Floor”.
 
 9.  Select your NewBlockSet again in the project window. In the Inspector window, click the New Block button.
+
 Some white text will appear in the space above the buttons and be called “NewBlock”. 
 You will need to select this white text by left-clicking on it. 
 When there is more than of these created in the window, it can be a little hard to select a specific block so be careful.
@@ -90,7 +91,7 @@ For example, in the c# we might define our floor block as
 
 In that case in Unity we will name our new block `BeautifulFloor`
 
-_**Note we don’t include the “Block” part of the class name when naming our object in Unity.**_
+_**Note: we don’t include the “Block” part of the class name when naming our object in Unity.**_
 
 ![](https://drive.google.com/uc?id=1UCXFaGoI0QoiIdDoFq0p_cRQrXeq1TyA)
 
