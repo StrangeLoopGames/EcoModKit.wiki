@@ -160,7 +160,7 @@ Below is an example which places all the required definitions for the BeautifulF
 
 ![](https://drive.google.com/uc?id=1yVzhGS6f3p5paiRgqC_8tu8VkbGommC8)
 
-
+```
 namespace Eco.Mods.TechTree
 {
     using Eco.Gameplay.Components;
@@ -210,7 +210,7 @@ namespace Eco.Mods.TechTree
     [IsForm("Floor", typeof(BeautifulBlockItem))]
     public partial class BeautifulFloorBlock : Block { }
 }
-
+```
 
 On the class definition of the Master Block type
 
