@@ -131,9 +131,9 @@ Below is an example which places all the required definitions for the BeautifulF
         using Eco.Gameplay.Systems.TextLinks;
         using Eco.Shared.Serialization;
         using Eco.World;
-        using Eco.World.Blocks;
+        using Eco.World.Blocks;`
 
-	//replace this recipe with your own.
+	`//replace this recipe with your own.
         public partial class BeautifulBlockRecipe : Recipe
         {
             public BeautifulBlockRecipe()
