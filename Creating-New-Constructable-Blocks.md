@@ -179,7 +179,7 @@ namespace Eco.Mods.TechTree
     {
         public BeautifulBlockRecipe()
         {
- this.Products = new CraftingElement[]
+            this.Products = new CraftingElement[]
             {
                 new CraftingElement<BeautifulBlockItem>() 
             };
@@ -216,9 +216,11 @@ namespace Eco.Mods.TechTree
 
 On the class definition of the Master Block type
 
-`[Serialized]`
-    	`[Solid, Constructed, Wall]`
-    	`public partial class BeautifulBlock : Block { }`
+```
+    [Serialized]
+    [Solid, Constructed, Wall]
+    public partial class BeautifulBlock : Block { }
+```
 
 This is to mainly to have something to link the Item Class to.
 
