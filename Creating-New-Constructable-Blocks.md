@@ -226,10 +226,10 @@ You can add it in the same space as the others to appear as
 
 
 **Block Attributes**
-**Solid**: Has Collision.
-**Wall**: Will be used to create Rooms.
-**Constructed**: The hammer can pick this up.
-**Watertight**: Allows the flow of water if surrounded by this block on the bottom and 2 sides.
+* **Solid**: Has Collision.
+* **Wall**: Will be used to create Rooms.
+* **Constructed**: The hammer can pick this up.
+* **Watertight**: Allows the flow of water if surrounded by this block on the bottom and 2 sides.
 
 The line `[IsForm("Floor", typeof(BeautifulBlockItem))]` is required to define the form of the block. Make sure you put the appropriate form in the quotes. “Floor, Wall, Cube, Roof, Column, Window, Stairs, Fence or Aqueduct”. See Step 14 in the Unity section for a description of Forms.
 
