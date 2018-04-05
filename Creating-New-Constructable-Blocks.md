@@ -54,9 +54,7 @@ This tutorial has been tested with the below Versions. If you are using a newer 
 
 ![](https://drive.google.com/uc?id=15rzspMGjXGXfg9e_4jODaZSGe6uABlPR)
 
-```
-A Block Set will group together all the models that are needed to display our new block.
-```
+_**A Block Set will group together all the models that are needed to display our new block.**_
 
 4. Create a folder for keeping things organised into your project window. Here I created a folder called `Blocks` under my Mods folder (EcoModMine). This is all just for organisation, it is your preference here what to name your folders.
 
@@ -91,7 +89,7 @@ For example, in the c# we might define our floor block as
 
 In that case in Unity we will name our new block `BeautifulFloor`
 
->_Note we don’t include the “Block” part of the class name when naming our object in Unity._
+_**Note we don’t include the “Block” part of the class name when naming our object in Unity.**_
 
 ![](https://drive.google.com/uc?id=1UCXFaGoI0QoiIdDoFq0p_cRQrXeq1TyA)
 
@@ -122,35 +120,34 @@ Place the model you are using for your block into the Mesh field. Here it really
 In this case I am using the model from the SampleObject, which is just a basic cube.
 Finally, drag the same material used in the block definition into Preview Material field.
 
-```
-Note: Adding an increased size under ‘Usage Cases’ would allow us to add more models and put conditions based on if there are adjacent blocks placed next to it in game. As the purpose of this tutorial is to get a block in game, I have not added that here but in a future update I will (hopefully?) add instructions for doing this.
-This would be necessary to have ‘reactive’ blocks that change direction like the Wall, or even to have blocks that change their “appearance” like some floors do.
-```
+
+**_Note: Adding an increased size under ‘Usage Cases’ would allow us to add more models and put conditions based on if there are adjacent blocks placed next to it in game. As the purpose of this tutorial is to get a block in game, I have not added that here but in a future update I will (hopefully?) add instructions for doing this._**
+**_This would be necessary to have ‘reactive’ blocks that change direction like the Wall, or even to have blocks that change their “appearance” like some floors do._**
+
 
 ![](https://drive.google.com/uc?id=13hrr62MGUuJuet182QDZE2m-S6qhqKK1)
 
 12. Click on the GameObject (MyBlocks) in the Hierachy that we made and renamed at step 1. You can now drag your NewBlockSet asset into the Element 0 field.
 
-```
-You can change the Size here and add additional Blocksets to this container. There is no need to have more than one Block Set Container to hold all BlockSets.
-```
+
+_**You can change the Size here and add additional Blocksets to this container. There is no need to have more than one Block Set Container to hold all BlockSets.**_
+
 
 ![](https://drive.google.com/uc?id=1wjes_joe2sn3N5Lk3I9wVxik41ONsnat)
 
 13.   We need to create an Icon for our new block. This is achieved by using the same process to create an Icon for a WorldObject in the ceiling fan tutorial. Put your image for the block in the Foreground and and set a background if desired. 
 
-_Remember: the colour you set your background to will be the colour of the text that comes up in game for your object._
+_**Remember: the colour you set your background to will be the colour of the text that comes up in game for your object.**_
 
 ![](https://drive.google.com/uc?id=1TmCCpaq9CJGg8xEGU4UtjuG9zyZcLHc2)
 
 14. So far we have added just one “form” for our new constructable block type.
 
-```
-Note: Forms are the available options given to the player when holding shift and scrolling with a hammer equipped and our “Block Type” in the carried slot.
+
+_**Note: Forms are the available options given to the player when holding shift and scrolling with a hammer equipped and our “Block Type” in the carried slo**_t.
 
 ![](https://drive.google.com/uc?id=1aQcKUZmzkfeKpIkgW2AkcwbjYLfy1z_N)
 
-```
 If you want to have multiple forms for your block you will need to repeat steps 7 -11 for each form. Each one will need a definition in c#, which we will look at below. Make sure you keep the naming convention discussed in mind.
 
 The simplest to add, as they already have icons in game as shown, are “Floor, Wall, Cube, Roof, Column, Window, Stairs”  Additionally the game also has icons (not shown) for “Fence and Aqueduct”.
@@ -227,13 +224,13 @@ The line `[Solid, Constructed, Wall]` are block attributes, there are others but
 You can add it in the same space as the others to appear as 
 `[Solid, Constructed, Wall, Watertight]`.
 
-```
+
 _**Block Attributes**_
 _**Solid**: Has Collision._
 _**Wall**: Will be used to create Rooms._
 _**Constructed**: The hammer can pick this up._
 _**Watertight**: Allows the flow of water if surrounded by this block on the bottom and 2 sides._
-```
+
 
 The line `[IsForm("Floor", typeof(BeautifulBlockItem))]` is required to define the form of the block. Make sure you put the appropriate form in the quotes. “Floor, Wall, Cube, Roof, Column, Window, Stairs, Fence or Aqueduct”. See Step 14 in the Unity section for a description of Forms.
 
