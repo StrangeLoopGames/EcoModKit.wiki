@@ -51,15 +51,26 @@ This tutorial has been tested with the below Versions. If you are using a newer 
 ![](https://drive.google.com/uc?id=1DEb-oJ9WSUq1yVCWPk2i7xgZwzNaFliG)
 
 3. Change the size of the Block Sets to 1.
-_A Block Set will group together all the models that are needed to display our new block._
+
+![](https://drive.google.com/uc?id=15rzspMGjXGXfg9e_4jODaZSGe6uABlPR)
+
+```
+A Block Set will group together all the models that are needed to display our new block.
+```
 
 4. Create a folder for keeping things organised into your project window. Here I created a folder called `Blocks` under my Mods folder (EcoModMine). This is all just for organisation, it is your preference here what to name your folders.
 
+![](https://drive.google.com/uc?id=1EAIkFVeaYxypzE_YMU7Up9rwExTv2QgH)
+
 5. Right-click on the folder and choose Create. Find VoxelEngine and select “BlockSet”
+
+![](https://drive.google.com/uc?id=1zGUuIo3PeyHPVORurv25D68HP8z3DRJ8)
 
 6. Change the NewBlockSet’s name to something representative of your set.The naming of the BlockSet asset is down to your preference. I have labeled mine “My Beautiful Blocks”. 
 
 7. Right-click on the folder and choose Create. Find VoxelEngine and select “CustomBuilder”
+
+![](https://drive.google.com/uc?id=1utoLmwNnAlSXFY_qYX_IWZ4DJ_CcpniS)
  
 8.  Rename the CustomBuilder.asset’s name so you can identify it as a specific type of block. The naming of this is also your preference. I have labelled my CustomBuilder “Beautiful Floor”.
 
@@ -81,6 +92,8 @@ For example, in the c# we might define our floor block as
 In that case in Unity we will name our new block `BeautifulFloor`
 _Note we don’t include the “Block” part of the class name when naming our object in Unity._
 
+![](https://drive.google.com/uc?id=1UCXFaGoI0QoiIdDoFq0p_cRQrXeq1TyA)
+
 10. Now that you have a Name drag the `CustomBuilder` script you created previously into the Builder field. This is the one I named “Beautiful Floor” earlier.
 
 Next add the material for your object to the Material field. 
@@ -92,6 +105,8 @@ Make sure Solid, BuildCollider?, and Rendered are all checked.
 Leave the other settings alone. These have uses but not for creating your first block. 
 
 Finally, make sure the shader of the material seen at the bottom is Curved/Standard. 
+
+![](https://drive.google.com/uc?id=1uEG8_oMM0nom-WUktZNo3IiSpb8gwzBw)
 
 11.  Next, select your ‘CustomBuilder’ in the project window and view the “Inspector” window.
 Change Usage Cases: Size to 1.
@@ -122,54 +137,54 @@ To begin with create a .cs file just like you did in the ceiling fan tutorial. C
 
 Below is an example which places all the required definitions for the BeautifulFloor and BeautifulCube blocks to be placed in the world. I have included recipe and item definitions for completeness. The recipe will require a correct implementation. There is a copyable template below the image as well as some additional notes after the template.
 
-`   namespace Eco.Mods.TechTree
-    {
-        using Eco.Gameplay.Components;
-        using Eco.Gameplay.DynamicValues;
-        using Eco.Gameplay.Items;
-        using Eco.Gameplay.Skills;
-        using Eco.Gameplay.Systems.TextLinks;
-        using Eco.Shared.Serialization;
-        using Eco.World;
-        using Eco.World.Blocks;`
+`    namespace Eco.Mods.TechTree`
+    `{`
+        `using Eco.Gameplay.Components;`
+        `using Eco.Gameplay.DynamicValues;`
+        `using Eco.Gameplay.Items;`
+        `using Eco.Gameplay.Skills;`
+        `using Eco.Gameplay.Systems.TextLinks;`
+        `using Eco.Shared.Serialization;`
+        `using Eco.World;`
+        `using Eco.World.Blocks;`
 
-	`//replace this recipe with your own.
-        public partial class BeautifulBlockRecipe : Recipe
-        {
-            public BeautifulBlockRecipe()
-            {
-                this.Products = new CraftingElement[]
-                {
-                     new CraftingElement<BeautifulBlockItem>()
-                };
-                this.Ingredients = new CraftingElement[]
-                {
-                    new CraftingElement<LogItem>(5),
-                    new CraftingElement<StoneItem>(5),
-                };
-                this.CraftMinutes = new ConstantValue(5);
-                this.Initialize("Beautiful Block", typeof(BeautifulBlockRecipe));
-                CraftingComponent.AddRecipe(typeof(WorkbenchObject), this);
-            }
-        }    
-        [Serialized]
-        [Solid, Constructed, Wall]
-        public partial class BeautifulBlock : Block { }
+	`//replace this recipe with your own.`
+        `public partial class BeautifulBlockRecipe : Recipe`
+        `{    `
+            `public BeautifulBlockRecipe()`
+            `{`
+                `this.Products = new CraftingElement[]`
+                `{`
+                     `new CraftingElement<BeautifulBlockItem>()`
+                `};`
+                `this.Ingredients = new CraftingElement[]`
+                `{`
+                    `new CraftingElement<LogItem>(5),`
+                    `new CraftingElement<StoneItem>(5),`
+                `};`
+                `this.CraftMinutes = new ConstantValue(5);`
+                `this.Initialize("Beautiful Block", typeof(BeautifulBlockRecipe));`
+                `CraftingComponent.AddRecipe(typeof(WorkbenchObject), this);`
+            `}`
+        `}    `
+        `[Serialized]`
+        `[Solid, Constructed, Wall]`
+        `public partial class BeautifulBlock : Block { }`
 
-        [Serialized]
-        [MaxStackSize(20)] // you can change this number to increase the stacksize
-        [Weight(10000)]
-        public partial class BeautifulBlockItem : BlockItem<BeautifulBlock>
-        {
-            public override string FriendlyName { get { return "Beautiful Blocks"; } }
-            public override string Description { get { return "Simply Beautiful"; } }
-        }
-        //add the below definition with name for each Form of the block you created.
-        [Serialized]
-        [Solid, Constructed, Wall]
-        [IsForm("Floor", typeof(BeautifulBlockItem))]
-        public partial class BeautifulFloorBlock : Block { }
-    }`
+        `[Serialized]`
+        `[MaxStackSize(20)] // you can change this number to increase the stacksize`
+        `[Weight(10000)]`
+        `public partial class BeautifulBlockItem : BlockItem<BeautifulBlock>`
+        `{`
+            `public override string FriendlyName { get { return "Beautiful Blocks"; } }`
+            `public override string Description { get { return "Simply Beautiful"; } }`
+        `}`
+        `//add the below definition with name for each Form of the block you created.`
+        `[Serialized]`
+        `[Solid, Constructed, Wall]`
+        `[IsForm("Floor", typeof(BeautifulBlockItem))]`
+        `public partial class BeautifulFloorBlock : Block { }`
+        `}`
 
 **Notes about the c#**
 
