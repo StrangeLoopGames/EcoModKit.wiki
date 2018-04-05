@@ -77,7 +77,7 @@ Some white text will appear in the space above the buttons and be called “NewB
 You will need to select this white text by left-clicking on it. 
 When there is more than of these created in the window, it can be a little hard to select a specific block so be careful.
 
-> _**NAMING CONSISTENCY WILL BE IMPORTANT HERE!**_
+### _**NAMING CONSISTENCY WILL BE IMPORTANT HERE!**_
 
 In the info panel below change the name of the of the block. You are going to want to think about what your block will be called in the c# we create later.
 
