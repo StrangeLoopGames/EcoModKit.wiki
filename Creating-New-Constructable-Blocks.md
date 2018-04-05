@@ -109,33 +109,56 @@ Finally, make sure the shader of the material seen at the bottom is Curved/Stand
 ![](https://drive.google.com/uc?id=1uEG8_oMM0nom-WUktZNo3IiSpb8gwzBw)
 
 11.  Next, select your ‘CustomBuilder’ in the project window and view the “Inspector” window.
+
+![](https://drive.google.com/uc?id=1G1XN616UGK4Xxmj1emB_08uYKdXzHawI)
+
 Change Usage Cases: Size to 1.
+
 Changing the size will create a new dropdown group called Element 0. This will have a number of properties underneath it.
-Place the model you are using for your block into the Mesh field. Here it really does want a model despite it being labelled Mesh. In this case I am using the model from the SampleObject, which is just a basic cube.
+
+Place the model you are using for your block into the Mesh field. Here it really does want a model despite it being labelled Mesh. 
+
+In this case I am using the model from the SampleObject, which is just a basic cube.
 Finally, drag the same material used in the block definition into Preview Material field.
 
 _Note: Adding an increased size under ‘Usage Cases’ would allow us to add more models and put conditions based on if there are adjacent blocks placed next to it in game. As the purpose of this tutorial is to get a block in game, I have not added that here but in a future update I will (hopefully?) add instructions for doing this.
 This would be necessary to have ‘reactive’ blocks that change direction like the Wall, or even to have blocks that change their “appearance” like some floors do._
 
+![](https://drive.google.com/uc?id=13hrr62MGUuJuet182QDZE2m-S6qhqKK1)
+
 12. Click on the GameObject (MyBlocks) in the Hierachy that we made and renamed at step 1. You can now drag your NewBlockSet asset into the Element 0 field.
 
+```
 You can change the Size here and add additional Blocksets to this container. There is no need to have more than one Block Set Container to hold all BlockSets.
+```
+
+![](https://drive.google.com/uc?id=1wjes_joe2sn3N5Lk3I9wVxik41ONsnat)
 
 13.   We need to create an Icon for our new block. This is achieved by using the same process to create an Icon for a WorldObject in the ceiling fan tutorial. Put your image for the block in the Foreground and and set a background if desired. 
+
 _Remember: the colour you set your background to will be the colour of the text that comes up in game for your object._
 
-14. So far we have added just one “form” for our new constructable block type.
-_Note: Forms are the available options given to the player when holding shift and scrolling with a hammer equipped and our “Block Type” in the carried slot (see image)._
+![](https://drive.google.com/uc?id=1TmCCpaq9CJGg8xEGU4UtjuG9zyZcLHc2)
 
+14. So far we have added just one “form” for our new constructable block type.
+
+```
+Note: Forms are the available options given to the player when holding shift and scrolling with a hammer equipped and our “Block Type” in the carried slot.
+
+![](https://drive.google.com/uc?id=1aQcKUZmzkfeKpIkgW2AkcwbjYLfy1z_N)
+
+```
 If you want to have multiple forms for your block you will need to repeat steps 7 -11 for each form. Each one will need a definition in c#, which we will look at below. Make sure you keep the naming convention discussed in mind.
 
 The simplest to add, as they already have icons in game as shown, are “Floor, Wall, Cube, Roof, Column, Window, Stairs”  Additionally the game also has icons (not shown) for “Fence and Aqueduct”.
 
-
+***
 ### Part 2 - C#
 To begin with create a .cs file just like you did in the ceiling fan tutorial. Create a new text file and rename it to an appropriate name. E.g. BeautifulBlocks.cs. Open the file in an editor (Notepad++ for example).
 
 Below is an example which places all the required definitions for the BeautifulFloor and BeautifulCube blocks to be placed in the world. I have included recipe and item definitions for completeness. The recipe will require a correct implementation. There is a copyable template below the image as well as some additional notes after the template.
+
+![](https://drive.google.com/uc?id=1yVzhGS6f3p5paiRgqC_8tu8VkbGommC8)
 
 `    namespace Eco.Mods.TechTree`
     `{`
@@ -201,11 +224,13 @@ The line `[Solid, Constructed, Wall]` are block attributes, there are others but
 You can add it in the same space as the others to appear as 
 `[Solid, Constructed, Wall, Watertight]`.
 
+```
 _**Block Attributes**_
 _**Solid**: Has Collision._
 _**Wall**: Will be used to create Rooms._
 _**Constructed**: The hammer can pick this up._
 _**Watertight**: Allows the flow of water if surrounded by this block on the bottom and 2 sides._
+```
 
 The line `[IsForm("Floor", typeof(BeautifulBlockItem))]` is required to define the form of the block. Make sure you put the appropriate form in the quotes. “Floor, Wall, Cube, Roof, Column, Window, Stairs, Fence or Aqueduct”. See Step 14 in the Unity section for a description of Forms.
 
@@ -215,6 +240,7 @@ Finally, make sure your class name of each form matches the name you gave the Bl
 
 Matches with “BeautifulFloor” named block inside the BlockSet in Unity.
 
+***
 ### Part 3 - Server Test
 
 Export your bundle from Unity to the Mods directory of your Eco Server, just like you did in the ceiling fan tutorial. Make sure you place your new C# script in the Mods folder also.
@@ -225,11 +251,18 @@ Once inside the game you can type in the chat box
 “/give YourNamedBlock”  (eg. /give BeautifulBlock)
 
 Your block should appear in the carried section with it’s icon.
+
+![](https://drive.google.com/uc?id=1aQcKUZmzkfeKpIkgW2AkcwbjYLfy1z_N)
+
 Equip the hammer. Hit Tab and left click on the picture of the default block form that is showing with the word “Shift” overlayed. Check each of the forms you created in your c# file is present.
 
 You will not see a ghost model appear for placing your new block but the hammer will give the interaction “Place” on screen.
 
+![](https://drive.google.com/uc?id=18M-ixEmhyMq9C01XXgeJp9Lmj9NDxgLm)
+
 Right click to place your block. The model and material of your block should appear in game.
+
+![](https://drive.google.com/uc?id=1N200GIUsyYJuqNTNtF71Uts0gqa0Y8OS)
 
 _End of Tutorial._ 
 
