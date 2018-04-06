@@ -19,7 +19,7 @@
 * [Debugging store interactions](Debugging-store-interactions)
 
 ### Creating Block Types
-* [Intro to Creating new Blocks](Creating-New-Constructable-Blocks)
+* [Intro to creating new blocks](Creating-New-Constructable-Blocks)
 
 
 ---  
