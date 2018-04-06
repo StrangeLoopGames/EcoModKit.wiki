@@ -17,7 +17,9 @@
 * [[Save-Load]]
 * [Reacting to player events](Reacting-To-Player-Events)
 * [Debugging store interactions](Debugging-store-interactions)
-* [[Creating-New-Constructable-Blocks]]
+
+## Creating Block Types
+* [Intro to Creating new Blocks](Creating-New-Constructable-Blocks)
 
 
 ---  
