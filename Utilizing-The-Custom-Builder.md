@@ -56,6 +56,7 @@ Add the material “RedWall” from the download to the Preview Material
 Click the button “Open Editor”. A new window will pop up on your screen. 
 
 7. _This is a fairly long step so I will break it into smaller parts so we can track our progress._
+
 a) **Here I’m going to explain what this step is going to achieve.**
 What we are going to do next is tell Unity what model to use for our “BeautifulWall” based on on the blocks that are neighboring it. Unity calls this block a Cube, but that doesn’t mean we need to use a cube model, it’s just a label. For clarity I will use the term Cube when referring to the block that we want to change models.
 
