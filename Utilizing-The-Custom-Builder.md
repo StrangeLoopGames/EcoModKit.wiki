@@ -118,7 +118,7 @@ Finally, do we want our Cube to behave this way for just “Beautiful Wall” bl
 
 c) **ii. Now, we will make our Cube React to the surrounding blocks.**
 
-_It is very easy to accidentally set conditions on a block you didn’t mean. Be careful and take you time. One of the easiest to do is try to put a condition on the "Free Space" and this can cause big issues in game if it is done. Always recheck there is no condition on this space as you can’t tell visually._
+_It is very easy to accidentally set conditions on a block you didn’t mean. Be careful and take your time. One of the easiest to do is try to put a condition on the "Free Space" and this can cause big issues in game if it is done. Always recheck there is no condition on this space as you can’t tell visually._
 
 Click on the button to the exact right of [Free Space] and then hit the “Add New Rule” button.
 
