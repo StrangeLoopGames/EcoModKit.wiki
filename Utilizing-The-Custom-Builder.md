@@ -58,6 +58,7 @@ Click the button “Open Editor”. A new window will pop up on your screen.
 7. _This is a fairly long step so I will break it into smaller parts so we can track our progress._
 
 a) **Here I’m going to explain what this step is going to achieve.**
+
 What we are going to do next is tell Unity what model to use for our “BeautifulWall” based on on the blocks that are neighboring it. Unity calls this block a Cube, but that doesn’t mean we need to use a cube model, it’s just a label. For clarity I will use the term Cube when referring to the block that we want to change models.
 
 First though, we need think about our Cube and how we want it to change / behave in response to other blocks. So we are going to visualise out what we expect to happen in game.
@@ -75,6 +76,7 @@ We would like it to look like it is connecting to each of the walls around it, s
 We still need to set conditions for straight wall segments to rotate correctly, so don’t worry about the upper and lower walls for now, we will deal with them later in the tutorial. Let’s finish setting up our Cube becoming that + first.
 
 b) **Setting up our Cube**
+
 In the CustomBuilder screen that we just brought up in Unity click  “Add New Cube”.
 
 
@@ -83,6 +85,7 @@ Drag in the model for the CrossWall to the field for the Game Object.
 Once it is in place click edit to the right. The screen that comes up might look daunting but it will all be explained in the next sub-step.
 
 c) **i. Here I will explain how we want our Cube to react to the surrounding Blocks.**
+
 The screen you get represents the offset blocks of all the blocks that surround our Cube in 3D space. That "Free Space" in the middle - center represents our Cube.
 _{Offsets are the positions that surround a block or space we care about.}_
 
