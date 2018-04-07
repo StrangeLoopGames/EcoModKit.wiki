@@ -295,7 +295,7 @@ _**End of Tutorial.**_
 
 Thanks to the following people in assisting getting this tutorial out in any of it’s revisions…
 
-* **ZeelNightwolf,** for providing editing, information, models for testing and general moral support :)
+* **ZeelNightwolf,** for providing editing, information, models for tutorial and general moral support :)
 
 * **Psycho Romeo,** for providing more awesome feedback on improving the simplicity, layout and language used throughout the tutorial. Also for putting up with Zeel and I arguing while reading the tutorial.
 
