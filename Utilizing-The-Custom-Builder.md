@@ -1,5 +1,5 @@
 The guide can also be found in the following GoogleDoc.
-[Utilizing the Custom Builder](https://docs.google.com/document/d/1ThyvdNJKnsOs-F1GHaCtIhIdTNoSVIEMJ9fS2rJoxdY/edit?usp=sharing)
+[Utilizing the Custom Builder](https://drive.google.com/file/d/1IRENKV2CI7G4DbuL02VCXPEo5pHCi6II/view?usp=sharing)
 
 Currently we are updating and writing this wiki page, the guide has all the images required.
 
@@ -24,7 +24,7 @@ This tutorial has been tested with the below Versions. If you are using a newer 
 
 * Have the above versions of Eco, and Unity Installed with the EcoModKit Setup in your Unity Project.
 * To have completed and understood the FZM Eco Mod Tutorial: Creating New Constructable Blocks
-* The 3 basic wall models and the materials from our download.
+* The 3 basic wall models and the materials from our [download](https://drive.google.com/file/d/1IRENKV2CI7G4DbuL02VCXPEo5pHCi6II/view?usp=sharing).
 
 ***
 ### Part 1 - Importing Models
