@@ -20,7 +20,7 @@
 
 ### Creating Block Types
 * [Intro to creating new blocks](Creating-New-Constructable-Blocks)
-* [Utilizing Custom Builder](Utilizing-The-Custom-Builder)
+* [Utilizing the Custom Builder](Utilizing-The-Custom-Builder)
 
 ---  
 
