@@ -113,16 +113,17 @@ By a Wall Block
 
 Here is a quick rundown of what each of the options means:
 
-_**Type:** refers to a specific type of block, maybe even the very block type we are creating. If we select this then our Cube will only respond to blocks of its type and not ALL walls._
+**Type:** refers to a specific type of block, maybe even the very block type we are creating. If we select this then our Cube will only respond to blocks of its type and not ALL walls.
 
-_**Solid:** will respond to any block who has that Solid checkbox from the BlockSet definition checked._
+**Solid:** will respond to any block who has that Solid checkbox from the BlockSet definition checked.
 
-_**Category:** allows us to make categories of blocks. This is also done in the BlockSet. We will have a look at it later when we actually define our Wall Block there. _
+**Category:** allows us to make categories of blocks. This is also done in the BlockSet. We will have a look at it later when we actually define our Wall Block there. 
+
 _This seems the most logical as we could put all walls into a single category so they can work together. Since ECO already has a category for Wall blocks and Window blocks called ‘Building’, this is what were going to use._
 
-_**This Type:** gives you a quick way of self referencing this block type (useful for Columns) _
+**This Type:** gives you a quick way of self referencing this block type (useful for Columns)
 
-_**Priority:** refers to the Blend Priority also in the BlockSet definition._
+**Priority:** refers to the Blend Priority also in the BlockSet definition.
 
 Go ahead and select **“Equals Category”** and enter ‘Building’ into the field.
 
