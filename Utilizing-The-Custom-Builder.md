@@ -1,5 +1,5 @@
 The guide can also be found in the following GoogleDoc.
-[Utilizing the Custom Builder](https://drive.google.com/file/d/1IRENKV2CI7G4DbuL02VCXPEo5pHCi6II/view?usp=sharing)
+[Utilizing the Custom Builder](https://docs.google.com/document/d/1ThyvdNJKnsOs-F1GHaCtIhIdTNoSVIEMJ9fS2rJoxdY/edit?usp=sharing)
 
 Currently we are updating and writing this wiki page, the guide has all the images required.
 
