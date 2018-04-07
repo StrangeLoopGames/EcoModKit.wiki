@@ -362,5 +362,7 @@ Thanks to the following people in assisting getting this tutorial out in any of 
 
 * **Psycho Romeo,** for providing more awesome feedback on improving the simplicity, layout and language used throughout the tutorial. Also for putting up with Zeel and I arguing while reading the tutorial.
 
+* **zEverdeen,** for providing feedback on flow and readability.
+
 * **Strange Loop Games,** for providing the game, and the EcoModKit.
 
