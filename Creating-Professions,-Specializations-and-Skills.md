@@ -284,7 +284,7 @@ Don’t forget to include the item definition for your item.
 Making all the skills and professions have icons requires you to create items in Unity like you would for any item.
 Each of the skills and the skillbook and skillscroll will need to be put into your Unity hierarchy. To do this follow the ceiling fan tutorial for creating the item icon.
 
-![Unity Hierarchy Image](https://drive.google.com/open?id=1IwJlYWTQ3VTmyASKE0RL1G0pUEB9K4Q6)
+![Unity Hierarchy Image](https://drive.google.com/uc?id=1IwJlYWTQ3VTmyASKE0RL1G0pUEB9K4Q6)
 
 **End of Tutorial.** 
 
