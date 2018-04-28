@@ -19,6 +19,7 @@ This tutorial has been tested with the below Versions. If you are using a newer 
 **What You Need:**
 
 * Have the above versions of Eco
+* A preferred code editor (notepad++, visual studio etc.)
 * To have completed and understood the ceiling-fan tutorial on the eco modkit wiki.
 
 
