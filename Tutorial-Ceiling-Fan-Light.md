@@ -158,6 +158,7 @@ I usually copy and modify the Template scene by:
 - Material Swapping
   - The model uses an emission texture that covers the light emitting area. One efficient way to make the light toggle on/off is to create a duplicate material with the emission turned off.
   - We will also assign the off material to the light so it doesn't flicker on -> off when placing.
+  - (note you need to set smoothness on the lit materal to 0 after 0.7.4)
 
 [[/images/tutorial/ObjectSetupLight1.gif|animation controller setup]]
 
