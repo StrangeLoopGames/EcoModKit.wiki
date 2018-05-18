@@ -34,17 +34,17 @@ It is important for us to make a distinction between “World Objects” (Crafti
 
 **World Objects:**
 
-*Have Collision (will stop you walking through them)
-*Are often 1 block in size or larger.
-*Typically interactable through a GUI
-*Have a range of components such as Authorisation or Crafting that might be added to them.
+* Have Collision (will stop you walking through them)
+* Are often 1 block in size or larger.
+* Typically interactable through a GUI
+* Have a range of components such as Authorisation or Crafting that might be added to them.
 
 **Blocks:**
 
-*Have Collision (will stop you walking through them) with the exception of Water which has no collision.
-*Are typically only 1 block in size.
-*Are interactable via a tool with no GUI
-*Have a range of attributes that describe how other things behave around them. (Solid, Watertight, Wall etc..)
+* Have Collision (will stop you walking through them) with the exception of Water which has no collision.
+* Are typically only 1 block in size.
+* Are interactable via a tool with no GUI
+* Have a range of attributes that describe how other things behave around them. (Solid, Watertight, Wall etc..)
 
 This is a really useful separation for function. However, there might be the case where we need a World Object to act have some Block attributes. The game already provides us with an example of this, ramps. Ramps are World Objects with interactivity turned off and that have Block attributes.
 
