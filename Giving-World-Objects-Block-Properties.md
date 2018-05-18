@@ -24,9 +24,9 @@ This tutorial has been tested with the below Versions. If you are using a newer 
 
 **What you Need:**
 
-*Have the above versions of Eco, and Unity Installed with the EcoModKit Setup in your Unity Project.
-*To have completed and understood the FZM Eco Mod Tutorial: Creating New Constructable Blocks
-*The world object model (Archway) and the materials from our download.
+* Have the above versions of Eco, and Unity Installed with the EcoModKit Setup in your Unity Project.
+* To have completed and understood the FZM Eco Mod Tutorial: Creating New Constructable Blocks
+* The world object model (Archway) and the materials from our download.
 
 
 Background
