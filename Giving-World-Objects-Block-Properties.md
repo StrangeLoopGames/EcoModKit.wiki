@@ -163,16 +163,16 @@ Give it a name (e.g. MyTypeofWorldObject ) make sure you know exactly what you t
 
 10. Set the following properties on your new block.
 
-Name - MyTypeofWolrdObject
-Layer - Terrain
-Category - Building
-Builder - None
-Material - None
-Solid - Unchecked
-BuildCollider - Unchecked
-Rendered - Unchecked
-Water - Unchecked
-Empty - Unchecked
+* Name - MyTypeofWorldObject
+* Layer - Terrain
+* Category - Building
+* Builder - None
+* Material - None
+* Solid - Unchecked
+* BuildCollider - Unchecked
+* Rendered - Unchecked
+* Water - Unchecked
+* Empty - Unchecked
 
 Everything else leave as default.
 
