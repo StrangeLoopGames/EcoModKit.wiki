@@ -1,5 +1,5 @@
 The guide can also be found in the following GoogleDoc.
-[Creating New Constructable Blocks](https://drive.google.com/open?id=1FxcMso4O4ZQ0gQEzO8ToJ84zN_PcuANkWan5UFm20oE)
+[Making World Objects Have Block Properties](https://drive.google.com/open?id=1FxcMso4O4ZQ0gQEzO8ToJ84zN_PcuANkWan5UFm20oE)
 
 # FZM. Eco Mod Tutorial: Making World Objects Have Block Properties
 
