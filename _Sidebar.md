@@ -22,6 +22,7 @@
 ### Creating Block Types
 * [Intro to creating new blocks](Creating-New-Constructable-Blocks)
 * [Utilizing the custom builder](Utilizing-The-Custom-Builder)
+* [Giving World Object Block Properties](Giving-World-Objects-Block-Properties)
 
 ---  
 
