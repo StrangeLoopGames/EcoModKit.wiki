@@ -56,9 +56,9 @@ Clearly this is for tutorial purposes as it is not intended that rooms have gaps
 A 3 X 3 World Object stuck in a wall would normally break a room as the room would see a gap of 3 X 3. Try sticking a Carpentry table in a wall gap to see that World Objects can’t be used to make walls.
 
 We will go through 3 steps:
-*Making the World Object in Unity
-*Creating the .cs to link it all.
-*Making the required BlockSets
+* Making the World Object in Unity
+* Creating the .cs to link it all.
+* Making the required BlockSets
 
 ***
 ### Part 1 - Making the World Object
@@ -75,10 +75,12 @@ Navigate to the unity package on your computer and import it into Unity.
 _**Note: The following steps are to change how the player collides with the object. Normally, you will use a box collider and the player will collide with it. Though, for our Archway we want to walk through it therefore we will set the player to collide with the Mesh instead.**_
 
 4. Select your object, right click the Box Collider Component and remove component.
+
 ![](https://drive.google.com/uc?id=1TmOucUjEJAwPMKglDrLtPD48XaRx3g3k)
 
 Now, click Add Component and add a Mesh Collider. 
-![](https://drive.google.com/open?id=1hhWnox-3aJNjq9vPD1OtHqkzNwQb6MZa)
+
+![](https://drive.google.com/uc?id=1hhWnox-3aJNjq9vPD1OtHqkzNwQb6MZa)
 
 _**Note: If the object you are trying to make here is something that needs to have vehicles run on it you should set the layer of the toplevel node for the object as Terrain. (Found in the top right of the inspector next to Tag.)
 Part 2 - Creating the C#**_
@@ -89,19 +91,19 @@ Part 2 - Creating the C#**_
 
 There are already some occupancy blocks defined. The list of these with the properties attached are: 
 
-SolidWorldObjectBlock - Solid 
+* SolidWorldObjectBlock - Solid 
 	//Stop water flow
 
-BuildingWorldObjectBlock - Solid, Wall
+* BuildingWorldObjectBlock - Solid, Wall
 	//Stop water flow and act as a wall for rooms
 
-FertileWorldObjectBlock - Solid, Fertile, Tilled
+* FertileWorldObjectBlock - Solid, Fertile, Tilled
 	//Stop water flow and allow object to grow plant in block above it.
 
-PipeSlotBlock - Solid
+* PipeSlotBlock - Solid
 	//Stop water flow & provide connection point for pipe.
 
-StoneRoadWorldObjectBlock -Solid, Wall, Road
+* StoneRoadWorldObjectBlock -Solid, Wall, Road
 	//Stop water flow, act as wall for rooms, have a cartspeed. (useful for ramps)
 	// also DirtRoadWorldObjectBlock and AsphaltRoadWorldObjectBlock
 
@@ -144,6 +146,8 @@ BlockOccupancy is how the game checks if an nothing is in the way of placing you
 If you want to create your own occupancy definition with different properties you would replace the ‘BuildingWorldObjectBlock’ in the above code with your defined block. You will need to define your block in a c# file too.
 
 Move onto Part 4 as you are not creating your own BlockSet.
+
+***
 
 ### Part 3 - Setting up the Blocksets in Unity &C#
 (if you want different properties.)
