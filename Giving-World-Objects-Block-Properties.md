@@ -161,7 +161,7 @@ Move onto Part 4 if you are not creating your own BlockSet.
 ### Part 3 - Setting up the Blocksets in Unity &C#
 (if you want different properties.)
 
-8. If you have not already got one create a new BlockSetContainer. See here.
+8. If you have not already got one create a new BlockSetContainer. [See Here](https://github.com/StrangeLoopGames/EcoModKit/wiki/Creating-New-Constructable-Blocks#part-1---unity).
 Make sure there is a free space for your new BlockSet to go in.
 
 9. Create a new BlockSet as per the linked tutorial. Create a new Block inside it.
