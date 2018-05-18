@@ -114,11 +114,17 @@ For what we want we can certainly use the ‘BuildingWorldObjectBlock’ occupan
 
 6. Create the c# code for the Archway object like you would for any block. (Item ,Object, Recipe)
 
+You should also include the following method in the Object code to stop the Object being interacted with.
+```
+public override InteractResult OnActInteract(InteractionContext context) => InteractResult.NoOp;
+```
+
+
 7. What we need to do is designate the BuildingWorldObjectBlock as the type of occupancy we want this object to have. To do that we need to have a static constructor for the object in the object class. It should look like this. 
 
 ```
     [Serialized]
-    public partial clas_s ArchwayObject : WorldObject
+    public partial class ArchwayObject : WorldObject
     {
         public override string FriendlyName { get { return "Archway"; } }
   
@@ -191,7 +197,7 @@ Everything else leave as default.
 
 ```
 
-Replace BlockAttribute with your desired attributes such a Solid, Wall, etc.
+Replace BlockAttribute with your desired attributes such a Solid, Wall, etc. (Leave Transient as it is used by the game code to make checks)
 
 Replace MyTypeofWorldObject  with the name you used in your BlockSet in Unity make sure you keep Block at the end in the c# and that your Unity name does not have Block at the end.
 
