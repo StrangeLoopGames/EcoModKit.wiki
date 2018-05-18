@@ -1,7 +1,10 @@
-FZM. Eco Mod Tutorial: Making World Objects Have Block Properties
+The guide can also be found in the following GoogleDoc.
+[Creating New Constructable Blocks](https://drive.google.com/open?id=1FxcMso4O4ZQ0gQEzO8ToJ84zN_PcuANkWan5UFm20oE)
+
+# FZM. Eco Mod Tutorial: Making World Objects Have Block Properties
 
 
-Introduction
+### Introduction
 
 Zeel Nightwolf and I have been making mods for the server we play on and wanted to share some of what we have learned along the way. (FZM = FishZeelMods, original, we know.) You can find me on Discord FishAus#0367. You can get in touch with Zeel, Zeel Nightwolf#7289.
 
@@ -9,36 +12,37 @@ This tutorial assumes you have either done the tutorial some previous tutorials.
 Ceiling-Fan tutorial: SeanAtr (SLG)
 Creating new constructable blocks: FZM tutorial.
 
-Before we Begin
+**Before we Begin**
+
 Compatible Versions (for this tutorial):
 This tutorial has been tested with the below Versions. If you are using a newer or outdated version this tutorial may not work. We will try to update tutorial with the latest versions.
 
-Eco Version 7.4
-EcoModKit version updated for 0.7.3
-Unity Version 2017.3.1f1
+* Eco Version 7.4
+* EcoModKit version updated for 0.7.3
+* Unity Version 2017.3.1f1
 
 
-What you Need:
+**What you Need:**
 
-Have the above versions of Eco, and Unity Installed with the EcoModKit Setup in your Unity Project.
-To have completed and understood the FZM Eco Mod Tutorial: Creating New Constructable Blocks
-The world object model (Archway) and the materials from our download.
+*Have the above versions of Eco, and Unity Installed with the EcoModKit Setup in your Unity Project.
+*To have completed and understood the FZM Eco Mod Tutorial: Creating New Constructable Blocks
+*The world object model (Archway) and the materials from our download.
 
 
 Background
 It is important for us to make a distinction between “World Objects” (Crafting tables, room decorations etc.) and ”Blocks” (walls, floors, terrain etc.) When we are creating the things which will go in the world.
 
 World Objects: 
-Have Collision (will stop you walking through them)
-Are often 1 block in size or larger.
-Typically interactable through a GUI
-Have a range of components such as Authorisation or Crafting that might be added to them.
+*Have Collision (will stop you walking through them)
+*Are often 1 block in size or larger.
+*Typically interactable through a GUI
+*Have a range of components such as Authorisation or Crafting that might be added to them.
 
 Blocks:
-Have Collision (will stop you walking through them) with the exception of Water which has no collision.
-Are typically only 1 block in size.
-Are interactable via a tool with no GUI
-Have a range of attributes that describe how other things behave around them. (Solid, Watertight, Wall etc..)
+*Have Collision (will stop you walking through them) with the exception of Water which has no collision.
+*Are typically only 1 block in size.
+*Are interactable via a tool with no GUI
+*Have a range of attributes that describe how other things behave around them. (Solid, Watertight, Wall etc..)
 
 This is a really useful separation for function. However, there might be the case where we need a World Object to act have some Block attributes. The game already provides us with an example of this, ramps. Ramps are World Objects with interactivity turned off and that have Block attributes.
 
@@ -50,10 +54,12 @@ Clearly this is for tutorial purposes as it is not intended that rooms have gaps
 A 3 X 3 World Object stuck in a wall would normally break a room as the room would see a gap of 3 X 3. Try sticking a Carpentry table in a wall gap to see that World Objects can’t be used to make walls.
 
 We will go through 3 steps:
-Making the World Object in Unity
-Creating the .cs to link it all.
-Making the required BlockSets
-Part 1 - Making the World Object
+*Making the World Object in Unity
+*Creating the .cs to link it all.
+*Making the required BlockSets
+
+***
+### Part 1 - Making the World Object
 1. For this tutorial we are providing a model and material to help you follow through the steps, feel free to use your own models and materials. 
 
 Download Model and Material
@@ -141,7 +147,7 @@ Move onto Part 4 as you are not creating your own BlockSet.
 
 
 
-Part 3 - Setting up the Blocksets in Unity &C#
+### Part 3 - Setting up the Blocksets in Unity &C#
 (if you want different properties.)
 
 8. If you have not already got one create a new BlockSetContainer. See here.
@@ -190,7 +196,7 @@ As at the top of the c# with the other references.
 
 
 
-Part 4 - Server Test
+### Part 4 - Server Test
 
 Export your bundle from Unity to the Mods directory of your Eco Server, just like you did in the ceiling fan tutorial. Make sure you place your new C# script in the Mods folder also.
 
@@ -204,17 +210,14 @@ Place it and then build a room using using the Archway as part of the wall.
 Once the room has no other gaps that would normally break the wall you should get room information appear.
 
 
+_End of Tutorial._ 
 
-
-
-
-End of Tutorial. 
-
-Acknowledgements:
+**Acknowledgements:**
 
 Thanks to the following people in assisting getting this tutorial out in any of it’s revisions…
 
-ZeelNightwolf, for providing editing, information, models for testing and general moral support :)
+* **ZeelNightwolf**, for providing editing, information, models for testing and general moral support :)
 
-Strange Loop Games, for providing the game, and the EcoModKit.
+* **Strange Loop Games**, for providing the game, and the EcoModKit.
+
 
