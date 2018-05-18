@@ -9,8 +9,8 @@ The guide can also be found in the following GoogleDoc.
 Zeel Nightwolf and I have been making mods for the server we play on and wanted to share some of what we have learned along the way. (FZM = FishZeelMods, original, we know.) You can find me on Discord FishAus#0367. You can get in touch with Zeel, Zeel Nightwolf#7289.
 
 This tutorial assumes you have either done the tutorial some previous tutorials.
-Ceiling-Fan tutorial: SeanAtr (SLG)
-Creating new constructable blocks: FZM tutorial.
+* [Ceiling-Fan tutorial: SeanAtr (SLG)](https://github.com/StrangeLoopGames/EcoModKit/wiki/Tutorial-Ceiling-Fan-Light)
+* [Creating new constructable blocks: FZM tutorial.](https://github.com/StrangeLoopGames/EcoModKit/wiki/Creating-New-Constructable-Blocks)
 
 **Before we Begin**
 
@@ -24,21 +24,21 @@ This tutorial has been tested with the below Versions. If you are using a newer 
 
 **What you Need:**
 
-* Have the above versions of Eco, and Unity Installed with the EcoModKit Setup in your Unity Project.
-* To have completed and understood the FZM Eco Mod Tutorial: Creating New Constructable Blocks
-* The world object model (Archway) and the materials from our download.
+* Have the above versions of Eco, and Unity Installed with the [EcoModKit](https://github.com/StrangeLoopGames/EcoModKit/wiki/Installation) Setup in your Unity Project.
+* To have completed and understood the [FZM Eco Mod Tutorial: Creating New Constructable Blocks](https://github.com/StrangeLoopGames/EcoModKit/wiki/Creating-New-Constructable-Blocks)
+* The world object model (Archway) and the materials from our [download](https://drive.google.com/uc?id=11XtifQ-hBygaOxBTHJD1hdgATg20bx19).
 
 
 ### Background
 It is important for us to make a distinction between “World Objects” (Crafting tables, room decorations etc.) and ”Blocks” (walls, floors, terrain etc.) When we are creating the things which will go in the world.
 
-World Objects: 
+** World Objects: **
 *Have Collision (will stop you walking through them)
 *Are often 1 block in size or larger.
 *Typically interactable through a GUI
 *Have a range of components such as Authorisation or Crafting that might be added to them.
 
-Blocks:
+** Blocks: **
 *Have Collision (will stop you walking through them) with the exception of Water which has no collision.
 *Are typically only 1 block in size.
 *Are interactable via a tool with no GUI
@@ -46,7 +46,7 @@ Blocks:
 
 This is a really useful separation for function. However, there might be the case where we need a World Object to act have some Block attributes. The game already provides us with an example of this, ramps. Ramps are World Objects with interactivity turned off and that have Block attributes.
 
-Creating different sized ramps might be useful for design aesthetics so it would be helpful to know how to set it all up. What is more interesting (IMHO) is the creation of large objects that might act as walls for your house, like the Rolling Stone Door in FZM_Tools Mod.
+Creating different sized ramps might be useful for design aesthetics so it would be helpful to know how to set it all up. What is more interesting (IMHO) is the creation of large objects that might act as walls for your house, like the Rolling Stone Door in [FZM_Tools Mod](https://fzmods2018.wixsite.com/fzmods/ecomods).
 
 This tutorial will go through how to make a Large Archway 3 X 3 , which will provide entry to and from a house and the room will not break behind it.
 Clearly this is for tutorial purposes as it is not intended that rooms have gaps that are not doors bigger than 1X2.
@@ -62,7 +62,7 @@ We will go through 3 steps:
 ### Part 1 - Making the World Object
 1. For this tutorial we are providing a model and material to help you follow through the steps, feel free to use your own models and materials. 
 
-Download Model and Material
+[Download Model and Material](https://drive.google.com/uc?id=11XtifQ-hBygaOxBTHJD1hdgATg20bx19)
 
 2.  The model and material are in a unity package.
 Open your project in Unity and got the menu Assets > Import Package > Custom Package.
@@ -70,14 +70,18 @@ Navigate to the unity package on your computer and import it into Unity.
 
 3. Set up the Archway model in your scene’s Hierarchy. Follow the guide on the ceiling fan to get your object set up correctly. 
 
-Note: The following steps are to change how the player collides with the object. Normally, you will use a box collider and the player will collide with it. Though, for our Archway we want to walk through it therefore we will set the player to collide with the Mesh instead. 
+_**Note: The following steps are to change how the player collides with the object. Normally, you will use a box collider and the player will collide with it. Though, for our Archway we want to walk through it therefore we will set the player to collide with the Mesh instead.**_
 
 4. Select your object, right click the Box Collider Component and remove component.
+![](https://drive.google.com/uc?id=1TmOucUjEJAwPMKglDrLtPD48XaRx3g3k)
 
 Now, click Add Component and add a Mesh Collider. 
+![](https://drive.google.com/open?id=1hhWnox-3aJNjq9vPD1OtHqkzNwQb6MZa)
 
-Note: If the object you are trying to make here is something that needs to have vehicles run on it you should set the layer of the toplevel node for the object as Terrain. (Found in the top right of the inspector next to Tag.)
-Part 2 - Creating the C#
+_**Note: If the object you are trying to make here is something that needs to have vehicles run on it you should set the layer of the toplevel node for the object as Terrain. (Found in the top right of the inspector next to Tag.)
+Part 2 - Creating the C#**_
+
+![](https://drive.google.com/open?id=1pPz1Vyt8z3M7LiTi8oat7PH2Y1kiKov1)
 
 5. We will be having the (invisible and non-collidable) occupancy blocks of the Archway have the block properties we desire. 
 
@@ -105,14 +109,9 @@ For what we want we can certainly use the ‘BuildingWorldObjectBlock’ occupan
 
 7. What we need to do is designate the BuildingWorldObjectBlock as the type of occupancy we want this object to have. To do that we need to have a static constructor for the object in the object class. It should look like this. 
 
-
-
-
-
-
-
+```
     [Serialized]
-    public partial class ArchwayObject : WorldObject
+    public partial clas_s ArchwayObject : WorldObject
     {
         public override string FriendlyName { get { return "Archway"; } }
   
@@ -132,6 +131,8 @@ For what we want we can certainly use the ‘BuildingWorldObjectBlock’ occupan
         }
     }
 
+```
+
 The 3 numbers in the Vector3i represent the x,y,z offsets of your Unity object.
 0,0,0 is the block that is”placed” in world. X & Z are the horizontal plane and Y is the vertical plane.
 
@@ -141,11 +142,6 @@ BlockOccupancy is how the game checks if an nothing is in the way of placing you
 If you want to create your own occupancy definition with different properties you would replace the ‘BuildingWorldObjectBlock’ in the above code with your defined block. You will need to define your block in a c# file too.
 
 Move onto Part 4 as you are not creating your own BlockSet.
-
-
-
-
-
 
 ### Part 3 - Setting up the Blocksets in Unity &C#
 (if you want different properties.)
@@ -173,6 +169,7 @@ Everything else leave as default.
 
 11. Create a c# file and add a class (you can of course just add this class to the c# file you created for the Archway.)
 
+```
      [Serialized, Transient, BlockAttribute, BlockAttribute]
     public class MyTypeofWorldObjectBlock : WorldObjectBlock
     {
@@ -183,17 +180,19 @@ Everything else leave as default.
         { }
     }
 
-
+```
 
 Replace BlockAttribute with your desired attributes such a Solid, Wall, etc.
 
 Replace MyTypeofWorldObject  with the name you used in your BlockSet in Unity make sure you keep Block at the end in the c# and that your Unity name does not have Block at the end.
 
 You will also need to add 
+
+```
 using Eco.World.Blocks;
+```
 
 As at the top of the c# with the other references.
-
 
 
 ### Part 4 - Server Test
@@ -209,6 +208,9 @@ The Archway should appear in your inventory along with it’s icon (Iif you gave
 Place it and then build a room using using the Archway as part of the wall. 
 Once the room has no other gaps that would normally break the wall you should get room information appear.
 
+![](https://drive.google.com/uc?id=13JAg23wDEirllos2yQgmUuWluc_w3gUh)
+
+![](https://drive.google.com/uc?id=1ap6dOY_GMPGz4hy9clL9pND-O1KIcErA)
 
 _End of Tutorial._ 
 
