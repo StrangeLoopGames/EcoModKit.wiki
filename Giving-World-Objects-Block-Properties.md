@@ -213,7 +213,7 @@ Boot up the server and a client and get into game.
 Once inside the game you can type in the chat box
 “/give Archway”  
 
-The Archway should appear in your inventory along with it’s icon (Iif you gave it one).
+The Archway should appear in your inventory along with its icon (if you gave it one).
 Place it and then build a room using using the Archway as part of the wall. 
 Once the room has no other gaps that would normally break the wall you should get room information appear.
 
