@@ -29,7 +29,7 @@ This tutorial has been tested with the below Versions. If you are using a newer 
 * The world object model (Archway) and the materials from our download.
 
 
-###Background
+### Background
 It is important for us to make a distinction between “World Objects” (Crafting tables, room decorations etc.) and ”Blocks” (walls, floors, terrain etc.) When we are creating the things which will go in the world.
 
 World Objects: 
