@@ -82,13 +82,13 @@ Now, click Add Component and add a Mesh Collider.
 
 ![](https://drive.google.com/uc?id=1hhWnox-3aJNjq9vPD1OtHqkzNwQb6MZa)
 
-_**Note: If the object you are trying to make here is something that needs to have vehicles run on it you should set the layer of the toplevel node for the object as Terrain. (Found in the top right of the inspector next to Tag.)
+_**Note: If the object you are trying to make here is something that needs to have vehicles run on it you should set the layer of the toplevel node for the object as Terrain. (Found in the top right of the inspector next to Tag.)**_
+
+![](https://drive.google.com/uc?id=1pPz1Vyt8z3M7LiTi8oat7PH2Y1kiKov1)
 
 ***
 
-### Part 2 - Creating the C#**_
-
-![](https://drive.google.com/open?id=1pPz1Vyt8z3M7LiTi8oat7PH2Y1kiKov1)
+### Part 2 - Creating the C#
 
 5. We will be having the (invisible and non-collidable) occupancy blocks of the Archway have the block properties we desire. 
 
