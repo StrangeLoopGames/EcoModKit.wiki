@@ -32,13 +32,15 @@ This tutorial has been tested with the below Versions. If you are using a newer 
 ### Background
 It is important for us to make a distinction between “World Objects” (Crafting tables, room decorations etc.) and ”Blocks” (walls, floors, terrain etc.) When we are creating the things which will go in the world.
 
-** World Objects: **
+**World Objects:**
+
 *Have Collision (will stop you walking through them)
 *Are often 1 block in size or larger.
 *Typically interactable through a GUI
 *Have a range of components such as Authorisation or Crafting that might be added to them.
 
-** Blocks: **
+**Blocks:**
+
 *Have Collision (will stop you walking through them) with the exception of Water which has no collision.
 *Are typically only 1 block in size.
 *Are interactable via a tool with no GUI
