@@ -148,7 +148,7 @@ BlockOccupancy is how the game checks if an nothing is in the way of placing you
 
 If you want to create your own occupancy definition with different properties you would replace the ‘BuildingWorldObjectBlock’ in the above code with your defined block. You will need to define your block in a c# file too.
 
-Move onto Part 4 as you are not creating your own BlockSet.
+Move onto Part 4 if you are not creating your own BlockSet.
 
 ***
 
