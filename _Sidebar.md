@@ -10,7 +10,6 @@
 
 ### Server
 * [[Custom-Chat-Commands]]
-* [[Everything-is-an-Item]]
 * [[Generic-Authorization]]
 * [[Item-Callbacks]]
 * [[Modifying-the-World]]
