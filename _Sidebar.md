@@ -18,6 +18,7 @@
 * [Reacting to player events](Reacting-To-Player-Events)
 * [Debugging store interactions](Debugging-store-interactions)
 * [Creating skills](Creating-Professions,-Specializations-and-Skills)
+* [Maintain mods automatically](maintain-mods-automatically)
 
 ### Creating Block Types
 * [Intro to creating new blocks](Creating-New-Constructable-Blocks)
