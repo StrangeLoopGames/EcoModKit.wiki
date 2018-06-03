@@ -230,5 +230,11 @@ Once the room has no other gaps that would normally break the wall you should ge
 
 _End of Tutorial._ 
 
+ **Acknowledgements:**
 
+Thanks to the following people in assisting getting this tutorial out in any of it’s revisions…
+
+* **ZeelNightwolf**, for providing editing, information, models for testing and general moral support :)
+
+* **Strange Loop Games**, for providing the game, and the EcoModKit.
 
