@@ -22,7 +22,7 @@
 ### Block Tutorials
 * [Intro to creating new blocks](Creating-New-Constructable-Blocks)
 * [Utilizing the custom builder](Utilizing-The-Custom-Builder)
-* [Giving World Object Block Properties](Giving-World-Objects-Block-Properties)
+* [Giving world objects, block properties](Giving-World-Objects-Block-Properties)
 
 ---  
 
