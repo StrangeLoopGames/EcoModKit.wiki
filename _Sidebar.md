@@ -19,7 +19,7 @@
 * [Creating skills](Creating-Professions,-Specializations-and-Skills)
 * [Maintain mods automatically](maintain-mods-automatically)
 
-### Creating Block Types
+### Block Tutorials
 * [Intro to creating new blocks](Creating-New-Constructable-Blocks)
 * [Utilizing the custom builder](Utilizing-The-Custom-Builder)
 * [Giving World Object Block Properties](Giving-World-Objects-Block-Properties)
