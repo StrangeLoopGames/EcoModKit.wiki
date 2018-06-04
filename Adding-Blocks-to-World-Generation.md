@@ -11,9 +11,10 @@ Zeel Nightwolf and I have been making mods for the server we play on and wanted 
 
 
 **Before we Begin**
+
 Compatible Versions (for this tutorial):
 
-This tutorial has been tested with the below Versions. If you are using a newer or outdated version this tutorial may not work. We will try to update tutorial with the latest versions.
+This tutorial has been tested with the below Versions. If you are using a newer or outdated version this tutorial may not work. We will try to update the tutorial with the latest versions.
 
 * Eco Version 7.4.6
 
@@ -69,7 +70,7 @@ namespace **Eco.Mods.TechTree**
 ```
 
 This is the **namespace** that the classes defined below are going to be contained in “**Eco.Mods.TechTree**” followed by the references to other namespaces that are required to compile these classes in the program. “ using …..”
-After this the class definition, with the _class name HewnLogFloorBlock_ followed by the definition of the other classes of HewnLogXXXBlock, but we only want the floor block right now.
+After this, the class definition, with the _class name HewnLogFloorBlock_ followed by the definition of the other classes of HewnLogXXXBlock, but we only want the floor block right now.
 
 We are interested in the namespace and class name. 
 Putting them together the complete reference is “**Eco.Mods.TechTree**._HewnLogFloorBlock_”.
@@ -91,7 +92,7 @@ On line 58 of the file you will see the following:
 ```
 
 This essentially starts the reading of the “modules” that will be used to generate the world.
-Directly after the you will see the first “module” defined:
+Directly after you will see the first “module” defined:
 
 ```
 
@@ -131,9 +132,9 @@ Change the _"DepthRange": {_
 **_Depth Range must be between 0.0 and 1.0._**
 
 Generate a new world. Sand is now only at the shore line level but digging it reveals that there is sand now 3 layers deep. Indicating depth may play a role in how far beneath the place “TopBlock” the blocks will go.
-We can test things a bit further by removing all modules except “shoreline” (I will post a full working config at the end of the tutorial with only the shoreline module)
+We can test things a bit further by removing all modules except “shoreline” (I will post a fully working config at the end of the tutorial with only the shoreline module)
 
-Finally Change the_ "HeightRange": {_
+Finally, Change the_ "HeightRange": {_
           _"min": -1.0,_
           _"max": 1.0_
 Change the _"DepthRange": {_
@@ -149,7 +150,7 @@ The block that will be placed in the module is defined in the default type this 
 _ "Default": {_
           _"Type": "Eco.World.Blocks.SandBlock, Eco.World"_
 
-Finally we have a name for the module (which is just a string for identification purposes) and a definition of an array of modules.      
+Finally, we have a name for the module (which is just a string for identification purposes) and a definition of an array of modules.      
 _ "Modules": []_
 There are no nested modules for the shoreline. 
 If we really wanted to we could nest a module inside this array and declare another type of block that would be generated on the shoreline. It would take the place of any sand block and would need to be created using a “StandardTerrainModule” not a “SimpleTerrainModule” to generate some groupings of the block. However, we are going to move onto looking at the next set of code to understand this a bit more.
@@ -177,7 +178,7 @@ The next module set is for the generation of the surface blocks. The first/top l
 ```
 
 Since we know what height and depth are doing we can move to the first sub-module. (you will notice the “Modules” array gets opened and then the next module starts).
-The first nested module is a bit more complex, and uses the StandardTerrainModule.
+The first nested module is a bit more complex and uses the StandardTerrainModule.
 
 ```
 
@@ -203,7 +204,7 @@ The first nested module is a bit more complex, and uses the StandardTerrainModul
             "Modules": [
 ```
 In addition to Height and Depth, we now have a “NoiseRange” and “NoiseFrequency” setting.
-Noise is method of blending materials to create textures. If you are interested here are some references:
+Noise is a method of blending materials to create textures. If you are interested here are some references:
 
 [https://en.wikipedia.org/wiki/Perlin_noise ](https://en.wikipedia.org/wiki/Perlin_noise )
 [http://flafla2.github.io/2014/08/09/perlinnoise.html](http://flafla2.github.io/2014/08/09/perlinnoise.html)
@@ -215,7 +216,7 @@ You set a “NoiseRange” which when checked will determine if the block is cha
 
 You set a “NoiseFrequency” which determines how often you hit the box to change the position of the needle.  This leaves you with 4 scenarios which can be tested (configs at end of tutorial)
 
-!ADD TABLE!
+![](https://drive.google.com/uc?id=1cl8WbBIBv5r6Mlbc6MuY3FpAcue-BTxx)
 
 So if you want more ore to generate in your world in larger veins, move the “NoiseRange” so that it includes numbers closer to 0 AND lower the “NoiseFrequency” for that ores sub-module.
 
@@ -310,11 +311,11 @@ Here is the code you can use for this to happen:
 ```
 You will need to place this carefully… Here is a screenshot showing where in the file I placed it assuming you have the base worldgenerator.eco file.
 
-!ADD CODE IMAGE!
+![](https://drive.google.com/uc?id=1FEehjlBA1xYkZaHaC9MvPuzPwg0txIk6)
 
 And here is some Hewn Log that was spawned on the surface of our new world…
 
-!ADD WORLD IMAGE!
+![](https://drive.google.com/uc?id=1Ya5kiGPjRkCMWnep64ofq3i3jSo2Qj1N)
 
 If something went wrong with inserting the JSON the compiler may have put some information in a dump file for you to diagnose what the issue was. 
 
