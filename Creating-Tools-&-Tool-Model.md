@@ -7,6 +7,7 @@ This page is under development while images are being created. Please use the go
 Zeel Nightwolf and I have been making mods for the server we play on and wanted to share some of what we have learned along the way. (FZM = FishZeelMods, original, we know.) You can find me on Discord `FishAus#0367`. You can get in touch with Zeel, `Zeel Nightwolf#7289`.
 
 This tutorial assumes you have either done the tutorial some previous tutorials.
+
 [Ceiling-Fan tutorial: SeanAtr](https://github.com/StrangeLoopGames/EcoModKit/wiki/Tutorial-Ceiling-Fan-Light)
 
 **Before we Begin**
