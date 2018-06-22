@@ -26,6 +26,7 @@
 * [Adding blocks to world generation](Adding-Blocks-to-World-Generation)
 
 ### Items & Objects
+* [Creating tools and tool models](Creating-Tools-&-Tool-Model)
 ---  
 
 **See all pages (above) for reference & usage tutorials.**
