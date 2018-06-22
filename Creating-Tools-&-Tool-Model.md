@@ -46,23 +46,25 @@ Since tools require a model we will need to attach that model to the tool node u
 
 We also want to store the tool on our player avatar when it is not out, so we will need to have some way to do that too.
 
-**Part 1: C#**
+***
+
+## Part 1: C#
 
 Poking sticks at stuff is fun. So the tool we will make in this tutorial is a stick that will tell us what we are poking at.
 
-Step 1: Open up the NewToolItem.cs file from the tutorial downloads. It has got a skeleton of what you need to create the code for a new Tool. 
+* Step 1: Open up the NewToolItem.cs file from the tutorial downloads. It has got a skeleton of what you need to create the code for a new Tool. 
 
-Step 2: Replace each instance of “NewToolItem” and “NewToolRecipe” in the code with
+* Step 2: Replace each instance of “NewToolItem” and “NewToolRecipe” in the code with
 “PokeyStickItem” and “PokeyStickRecipe” respectively.
 
-Step 3: Change the ‘FriendlyName’ and ‘Description’ of the PokeyStick:
+* Step 3: Change the ‘FriendlyName’ and ‘Description’ of the PokeyStick:
 
 ```
  public override string FriendlyName { get { return "Pokey Stick"; } } // the in-game name
  public override string Description { get { return "What can you poke a stick at?"; } } // the in-game description
 ```
 
-Step 4: Decide if you want the stick to break over time with use. If you do change 0 in the following line to `DurabilityMax / 750f.`
+* Step 4: Decide if you want the stick to break over time with use. If you do change 0 in the following line to `DurabilityMax / 750f.`
 
 ```
 public override float DurabilityRate { get { return DurabilityMax / 750f; } } // the rate of durability loss with each use
@@ -78,12 +80,13 @@ private static IDynamicValue caloriesBurn = CreateCalorieValue(0, typeof(Logging
         public override IDynamicValue CaloriesBurn { get { return caloriesBurn; } }
 ```
 
-Step 5: change the ‘LeftActionDescription’ to return “Poke”:
+* Step 5: change the ‘LeftActionDescription’ to return “Poke”:
 
 ```
 public override string LeftActionDescription { get { return "Poke"; } } // on screen display of action on left click.
 ```
-Step 6: Implement the code to get the information we need in OnLeftClick.
+
+* Step 6: Implement the code to get the information we need in OnLeftClick.
 
 You can copy and paste the following code. Make sure you replace all of the OnActLeft method in the code: (you only need the `BurnCalories(context.Player)` if you want to burn calories.
 
@@ -112,9 +115,12 @@ public override InteractResult OnActLeft(InteractionContext context) // what the
 
 This code will put the Name of the target under our interaction cursor into the chat box temporarily. We also are overriding the the ‘ShouldHighlight’ method to highlight almost everything in the game.
 
-**Part 2: Unity**
+***
 
-Step 7: Begin by importing the NewToolItem.unitypackage from the .zip download.
+
+## Part 2: Unity
+
+* Step 7: Begin by importing the NewToolItem.unitypackage from the .zip download.
 
 The import screen should look like this.
 Once the assets are in your project window, duplicate a sample object from the modkit.
@@ -123,15 +129,15 @@ Once duplicated drag the ‘ToolName’ prefab to the Tool node of your new Item
 
 This “should” import the nodes for a new tool with the correct transform values. Each nodes values is gone through below so you can check they did import correctly as we move through the tutorial
 
-Step 8: Rename Sample Item to “PokeyStickItem” in the hierarchy. And rename “ToolName” and “ToolNameRoot” replacing ToolName with PokeyStick
+* Step 8: Rename Sample Item to “PokeyStickItem” in the hierarchy. And rename “ToolName” and “ToolNameRoot” replacing ToolName with PokeyStick
 
 _Setting up the Icon using the background and foreground in the Icon subnode can be found in the Ceiling Light tutorial._
 
-Step 9: You will need to ensure the various nodes for the correct placement of the tool in the hand have the right values.The naming of many  nodes is important and so are the transform values (found in the inspector tab). 
+* Step 9: You will need to ensure the various nodes for the correct placement of the tool in the hand have the right values.The naming of many  nodes is important and so are the transform values (found in the inspector tab). 
 
 The following images show how to label the nodes under a root node and each of the transform values. We will walk through using the right hand side as only 1 side needs to exist.
 
-Step 9: Select the renamed ‘PokeyStick’ subnode directly underneath the ‘Tool’ node
+* Step 10: Select the renamed ‘PokeyStick’ subnode directly underneath the ‘Tool’ node
 
 
 On this in the inspector view you will need to add the following components:
@@ -139,15 +145,15 @@ Tool Interactions
 Perform Interaction
 The transform elements on this node are all 0. Ensure the tool interactions are all unchecked.
 
-Step 10: The ToolRoot needs a rotation of 180 in the y-axis.
+* Step 11: The ToolRoot needs a rotation of 180 in the y-axis.
 
-Step 11: The next node should be named ShoulderJoint_R and have the following transform values.
+* Step 12: The next node should be named ShoulderJoint_R and have the following transform values.
 
-Step 12: The next node should be named ElbowJoint_R and have the following transform values.
+* Step 13: The next node should be named ElbowJoint_R and have the following transform values.
 
-Step 13: The next node should be named WristJoint_R and have the following transform values.
+* Step 14: The next node should be named WristJoint_R and have the following transform values.
 
-Step 14: You will now need to attach the PokeyStick.fbx provided. Drag the .fbx under the node ‘Tool_FBXtemp’ this allows us to use the placeholder to set some values on the .fbx.
+* Step 15: You will now need to attach the PokeyStick.fbx provided. Drag the .fbx under the node ‘Tool_FBXtemp’ this allows us to use the placeholder to set some values on the .fbx.
 If you are creating your own model then drag it underneath the temp instead.
 
 
@@ -161,12 +167,12 @@ Small changes to these numbers are best while you learn how they change the mode
 
 Trial and error to get what you want here is best.
 
-Step 15: ToolNameHeadJoint_R is the final node in the skeleton and extends up the tool. This is most useful if you have a point of contact on the tool you would like to use (especially if a tool is animated). Rename this to PokeyStickHeadJoint_R.
+* Step 16: ToolNameHeadJoint_R is the final node in the skeleton and extends up the tool. This is most useful if you have a point of contact on the tool you would like to use (especially if a tool is animated). Rename this to PokeyStickHeadJoint_R.
 Because the point of contact will differ for each tool again these transform values can be different for each too. (though the rotation values will likely be the same).
 
 
 
-Step 16: Select the ‘PokeyStick’ subnode directly underneath the ‘Tool’ node again.
+* Step 17: Select the ‘PokeyStick’ subnode directly underneath the ‘Tool’ node again.
 The tool interaction script has a few options to consider: 
 
 * ‘Has Take Animation’ and ‘Has Place Animation’ will allow you to attach animations (using an animator component and animation controller) to the model. 
@@ -180,12 +186,12 @@ Note: Animation can be hard for tools as it requires a sense of positioning of t
 
 We are not attaching any of these to this tool but it is useful to know what we can use on other tools.
 
-Step 17: If you don’t already have a node called ‘Avatar’ under the PokeyStickItem then right-click the ‘Tools’  node in your hierarchy and create empty. Rename it to ‘Avatar’ and make sure it is a direct subnode of ‘PokeyStickItem’. 
+* Step 18: If you don’t already have a node called ‘Avatar’ under the PokeyStickItem then right-click the ‘Tools’  node in your hierarchy and create empty. Rename it to ‘Avatar’ and make sure it is a direct subnode of ‘PokeyStickItem’. 
 
 Add the component called AvatarAttachedPart in the inspector view.
 
-Note: The modkit version of this file may be broken, [download a working version here](https://drive.google.com/open?id=18cC7Frjwl1MWnnqLTPVHzr1O9ueciF4H) until it is updated.
-Just replace the script in your modkit with this one if the tool won't show in third person when you have completed the tutorial.
+_Note: The modkit version of this file may be broken, [download a working version here](https://drive.google.com/open?id=18cC7Frjwl1MWnnqLTPVHzr1O9ueciF4H) until it is updated._
+_Just replace the script in your modkit with this one if the tool won't show in third person when you have completed the tutorial._
 
 In this component add the PokeyStick.fbx object to both the male and female Prefab fields.
 We also need to give the name of the specific attachment point to which the tool should be placed on the avatar when not being carried.
@@ -196,7 +202,8 @@ The images below show the attachment point names and the positions in game on th
 
 As you can see not all tools attach to the Avatar. Also animation and graphics updates on the client side are often glitchy so be prepared for this to not always look smooth, or for it look like you have multiple tools in your hand at once, especially in third person.
 
-**Part 3: Server Tests**
+## Part 3: Server Tests
+
 Now that you have both the c# and unity complete you can build the unity package and place it and the c# file for the Pokey Stick in the mods folder of your Eco Server.
 
 You can give yourself the Pokey Stick by using the command ‘/give PokeyStick’ in the chatbox.
@@ -206,8 +213,10 @@ Pull our the Pokey Stick by highlighting it in your action bar. Images below are
 
 **End of Tutorial.**
 
+***
 
-**Additional Info beyond the tutorial:**
+
+## Additional Info beyond the tutorial:
 
 **Extensions of existing tools**
 
