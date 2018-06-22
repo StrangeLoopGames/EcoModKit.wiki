@@ -25,6 +25,7 @@
 * [Giving world objects, block properties](Giving-World-Objects-Block-Properties)
 * [Adding blocks to world generation](Adding-Blocks-to-World-Generation)
 
+### Items & Objects
 ---  
 
 **See all pages (above) for reference & usage tutorials.**
