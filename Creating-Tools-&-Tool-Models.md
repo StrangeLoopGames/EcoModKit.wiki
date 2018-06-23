@@ -178,7 +178,7 @@ The transform elements on this node are all 0. Ensure the tool interactions are 
 **Step 15:** You will now need to attach the PokeyStick.fbx provided. Drag the .fbx under the node ‘Tool_FBXtemp’ this allows us to use the placeholder to set some values on the .fbx.
 If you are creating your own model then drag it underneath the temp instead.
 
-![](https://drive.google.com/open?id=1bIyWXrAl9jjIZ_qYhGC5Xab-QeR-QR8w)
+![](https://drive.google.com/uc?id=1bIyWXrAl9jjIZ_qYhGC5Xab-QeR-QR8w)
 
 Once done you can drag the ‘PokeyStick’ under the WristJoint_R. See the values of the PokeyStick change to where we want them.
 
