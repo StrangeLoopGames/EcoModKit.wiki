@@ -62,14 +62,14 @@ Poking sticks at stuff is fun. So the tool we will make in this tutorial is a st
 **Step 2:** Replace each instance of “NewToolItem” and “NewToolRecipe” in the code with
 “PokeyStickItem” and “PokeyStickRecipe” respectively.
 
-**Step 3: **Change the ‘FriendlyName’ and ‘Description’ of the PokeyStick:
+**Step 3:** Change the ‘FriendlyName’ and ‘Description’ of the PokeyStick:
 
 ```
  public override string FriendlyName { get { return "Pokey Stick"; } } // the in-game name
  public override string Description { get { return "What can you poke a stick at?"; } } // the in-game description
 ```
 
-**Step 4: **Decide if you want the stick to break over time with use. If you do change 0 in the following line to `DurabilityMax / 750f.`
+**Step 4:** Decide if you want the stick to break over time with use. If you do change 0 in the following line to `DurabilityMax / 750f.`
 
 ```
 public override float DurabilityRate { get { return DurabilityMax / 750f; } } // the rate of durability loss with each use
