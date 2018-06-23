@@ -1,8 +1,6 @@
 The guide can also be found in the following GoogleDoc.
 [Creating Tools & Tool Models](https://docs.google.com/document/d/1O069mY72QAw5syAdwcGXuoj5FCsXgSQFNb2E2O6QfRA/edit?usp=sharing)
 
-This page is under development while images are being created. Please use the google doc above as the best reference.
-
 ### Introduction
 Zeel Nightwolf and I have been making mods for the server we play on and wanted to share some of what we have learned along the way. (FZM = FishZeelMods, original, we know.) You can find me on Discord `FishAus#0367`. You can get in touch with Zeel, `Zeel Nightwolf#7289`.
 
