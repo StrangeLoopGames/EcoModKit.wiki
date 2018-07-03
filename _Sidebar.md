@@ -18,6 +18,8 @@
 * [Debugging store interactions](Debugging-store-interactions)
 * [Creating skills](Creating-Professions,-Specializations-and-Skills)
 * [Maintain mods automatically](maintain-mods-automatically)
+* [Overriding Translations](Overriding-Translations)
+
 
 ### Block Tutorials
 * [Intro to creating new blocks](Creating-New-Constructable-Blocks)
