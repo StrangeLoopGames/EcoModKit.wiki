@@ -10,7 +10,9 @@ Where STRINGID is the text StringID tag for that string. You can find the string
 To override a string, simply add a new line to your CSV and fill out the values. For example;
 
 `CURRENCY,,"Money","Moolah","Argent","Dinero"`
+
 `DISTANCE,,"Distance","<-->","Distance","Distancia"`
+
 `DEFAULT,,"Wolf","Big Bite Dog","Loup","Lobo"`
 
 **Note:** The StringID "DEFAULT" is used for all strings that have not yet been assigned an official StringID. In these cases, the English literal string is used as the de facto "key" in the localization system. As such, the English string cannot be altered in these cases.
