@@ -11,4 +11,6 @@ To override a string, simply add a new line to your CSV and fill out the values.
 
 `CURRENCY,,"Money"`
 
+When changing translations in this way, you'll need to reload the localizer every time you make a change. This can be done easily with the Localizer/Load Localization Tables menu item in the Server UI.
+
 The StringID "DEFAULT" is used for all strings that have not yet been assigned an official StringID. In these cases, the English literal string is used as the de facto "key" in the localization system. As such, the English string cannot be altered in these cases.
