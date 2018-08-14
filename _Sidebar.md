@@ -19,6 +19,7 @@
 * [Creating skills](Creating-Professions,-Specializations-and-Skills)
 * [Maintain mods automatically](maintain-mods-automatically)
 * [Overriding Translations](Overriding-Translations)
+* [Creating UIs for Mods](Creating-UIs-for-Mods)
 
 
 ### Block Tutorials
