@@ -1,6 +1,7 @@
 # Mod Kit Installation
 
-1. Install Unity 2018.x or 2017.3.0f3 https://www.unity3d.com anything before this is likely to give you errors.
+1. Install Unity version listed in [ProjectVersion.txt](https://github.com/StrangeLoopGames/EcoModKit/raw/master/ProjectVersion.txt) from [Unity Archive](https://unity3d.com/get-unity/download/archive)
+   * Newer/Older versions may not work correctly
 2. Make a fresh, empty project.
 3. Download and import the [Eco ModKit](https://github.com/StrangeLoopGames/EcoModKit/raw/master/EcoModKit.unitypackage "ModKit") unity package.
 
