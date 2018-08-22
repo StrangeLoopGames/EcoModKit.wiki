@@ -1,14 +1,9 @@
 # Mod Kit Installation
 
-1. Install Unity version listed in [ProjectVersion.txt](https://github.com/StrangeLoopGames/EcoModKit/raw/master/ProjectVersion.txt) from [Unity Archive](https://unity3d.com/get-unity/download/archive)
+1. Install Unity version listed [here](https://github.com/StrangeLoopGames/EcoModKit/raw/master/ProjectVersion.txt), you can download it from [Unity Archive](https://unity3d.com/get-unity/download/archive)
    * Newer/Older versions may not work correctly
+   * The next release of Eco may be using a different unity version. To test with the version that matches 'staging' on steam use the Unity version listed [here](https://github.com/StrangeLoopGames/EcoModKit/raw/staging/ProjectVersion.txt)
 2. Make a fresh, empty project.
-3. Download and import the [Eco ModKit](https://github.com/StrangeLoopGames/EcoModKit/raw/master/EcoModKit.unitypackage "ModKit") unity package.
-
-As 06/20/2018 (mm/dd/yyyy) the Unity project needs to be running .NET 4.x. 
-There is potential you will get script errors if you are not.
-
-To change your Unity project goto Edit -> Project Settings -> Player 
-Find configuration and make sure 'Runtime Version' is set to .NET 4.x
+3. Download and import the [Release Eco ModKit](https://github.com/StrangeLoopGames/EcoModKit/raw/master/EcoModKit.unitypackage "ModKit") to develop mods for the currently released build or [Staging Eco ModKit](https://github.com/StrangeLoopGames/EcoModKit/raw/staging/EcoModKit.unitypackage "ModKit") for testing with the staging build. (Usually they will be the same but they have important differences for 0.7.7)
 
 Check the other tutorials for mod kit usage.
