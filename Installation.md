@@ -7,4 +7,4 @@
 3. Download and import the [Eco ModKit](https://github.com/StrangeLoopGames/EcoModKit/raw/master/EcoModKit.unitypackage "ModKit") unity package.
 
 # Staging Versions
-The 0.7.7 release comes with a major unity upgrade to 2018.2, this change is going to require rebuilding mod bundles. To prepare for that change you can test mods by building with [Staging Eco ModKit] and the Unity version listed [here](https://github.com/StrangeLoopGames/EcoModKit/raw/staging/ProjectVersion.txt)
+The 0.7.7 release comes with a major unity upgrade to 2018.2, this change is going to require rebuilding mod bundles. To prepare for that change you can test mods by building with [Staging Eco ModKit](https://github.com/StrangeLoopGames/EcoModKit/raw/master/EcoModKit.unitypackage) and the Unity version listed [here](https://github.com/StrangeLoopGames/EcoModKit/raw/staging/ProjectVersion.txt)
