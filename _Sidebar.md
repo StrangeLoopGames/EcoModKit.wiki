@@ -1,6 +1,7 @@
 ### [[Introduction|Home]]
 
 * [[Installation]]
+* [[Tutorial Video]]
 
 ### Client
 * [Getting Started](Items-&-World-Objects)
