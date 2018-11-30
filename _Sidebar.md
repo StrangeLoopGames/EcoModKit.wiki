@@ -24,8 +24,7 @@
 
 
 ### Block Tutorials
-* [Intro to creating new blocks](Creating-New-Constructable-Blocks)
-* [Utilizing the custom builder](Utilizing-The-Custom-Builder)
+* [Creating new blocks](Creating-New-Constructable-Blocks)
 * [Giving world objects, block properties](Giving-World-Objects-Block-Properties)
 * [Adding blocks to world generation](Adding-Blocks-to-World-Generation)
 
