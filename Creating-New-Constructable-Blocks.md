@@ -3,6 +3,7 @@ The guide can also be found in the following GoogleDoc.
 
 # FZM. Eco Mod Tutorial: Creating New Constructable Blocks
 
+# PAGE UNDER CONSTRUCTION PLEASE USE GOOGLE DOC
 
 ### Introduction
 I am going to put this up here until the dev's decide to make a better tutorial (probably with cool animated GIF's and things). 
