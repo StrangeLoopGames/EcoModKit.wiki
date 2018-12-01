@@ -7,7 +7,7 @@ FZM have been making mods for the server we play on and wanted to share some of 
 We release our tutorials on Google Drive as it is easier to update and manage. If you are having issues gaining access to a tutorial feel free to contact us and we will try and solve the problem. 
 
 ## Tutorial
-This tutorial will show you how to create new constructable blocks (like HewnLogs, Bricks, etc.) with their different forms (Window, Wall, etc).
+This tutorial will show you how to create tools (like the hammer, or Bow) and apply models so they appear on your character. 
 
 You can find the tutorial [here](https://docs.google.com/document/d/1O069mY72QAw5syAdwcGXuoj5FCsXgSQFNb2E2O6QfRA/edit?usp=sharing).
 
