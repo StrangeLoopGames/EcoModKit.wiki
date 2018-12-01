@@ -9,7 +9,6 @@ We release our tutorials on Google Drive as it is easier to update and manage. I
 ## Tutorial
 This tutorial will show you how to Create Professions, Specialisations, and Skills.
 
-You can find the tutorial here:
-https://docs.google.com/document/d/10ddIGoLlV5QUzVWgJ2BpwodsGFkdKwEAIo-IMu_V1wU/edit?usp=sharing
+You can find the tutorial [here](https://docs.google.com/document/d/10ddIGoLlV5QUzVWgJ2BpwodsGFkdKwEAIo-IMu_V1wU/edit?usp=sharing)
 
 Updated: 01/12/2018 for ECO version 7.8.4
