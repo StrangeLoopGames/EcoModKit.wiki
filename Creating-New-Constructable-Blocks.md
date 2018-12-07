@@ -14,7 +14,7 @@ You can find the tutorial [here](https://docs.google.com/document/d/1zQFcIxWZcPS
 Updated: 07/12/2018 for ECO version 7.8.5
 
 ## NOTES:
-Outdated EcoModKit maybe a cause of Block not showing up in game.
+Outdated EcoModKit maybe a cause of Blocks not showing up in game.
 
 
 
