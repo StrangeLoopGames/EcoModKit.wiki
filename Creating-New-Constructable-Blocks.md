@@ -11,7 +11,10 @@ This tutorial will show you how to create new constructable blocks (like HewnLog
 
 You can find the tutorial [here](https://docs.google.com/document/d/1zQFcIxWZcPSZgc3PzbsXHj373Z_ndUW_Q7HfI3iFV5E/edit?usp=sharing).
 
-Updated: 30/11/2018 for ECO version 7.8.4
+Updated: 07/12/2018 for ECO version 7.8.5
+
+## NOTES:
+Outdated EcoModKit maybe a cause of Block not showing up in game.
 
 
 
