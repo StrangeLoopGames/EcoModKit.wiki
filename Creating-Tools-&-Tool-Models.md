@@ -1,0 +1,1 @@
+<ecoicon item='Mortared Sandstone'></ecoicon>
