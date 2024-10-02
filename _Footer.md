@@ -1,1 +1,1 @@
- 
+Life punishes those who come too late
